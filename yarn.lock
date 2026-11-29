@@ -5810,9 +5810,9 @@ fast-equals@^4.0.3:
   integrity sha512-G3BSX9cfKttjr+2o1O22tYMLq0DPluZnYtq1rXumE1SpL/F/SLIfHx08WYQoWSIpeMYf8sRbJ8++71+v6Pnxfg==
 
 fast-equals@^5.3.3:
-  version "5.4.5"
-  resolved "https://registry.yarnpkg.com/fast-equals/-/fast-equals-5.4.5.tgz#df1401ad0b25f38ceccd94008173576a5bc8f320"
-  integrity sha512-yKEpcFuRPu/pTQL2VB8YKE2yFldrLlIsoWtJeBnAdqEhvu21OgkFT0C8njf/xYc2LSZGEr3K9JGjthHJxnVLvQ==
+  version "5.4.6"
+  resolved "https://registry.yarnpkg.com/fast-equals/-/fast-equals-5.4.6.tgz#a95f1691990d949daa8dc26de8cc7cfe512b2f46"
+  integrity sha512-Fct9BhHNYUb/EcfCK9v/+17thDSkIveUASWpUeACQ2mOiCDKrJfjMb2yQLHSYzobH++NWmt3ioJN8tfPvIxb3A==
 
 fast-glob@^3.2.9:
   version "3.3.3"
@@ -8534,14 +8534,14 @@ regexp.prototype.flags@^1.5.1:
     set-function-name "^2.0.2"
 
 regexpu-core@^6.5.4:
-  version "6.5.4"
-  resolved "https://registry.yarnpkg.com/regexpu-core/-/regexpu-core-6.5.4.tgz#9d0fd7e27f494b925cf0f5f876194494deda9587"
-  integrity sha512-VpdamrZ9bw4YmvMZfTA3Yg8IHU9Guvg21bonvgjC4l3KfBkOqCPJesHakz7cQeE4Vh4zz4r4Gy6igAcnJxZv9g==
+  version "6.5.5"
+  resolved "https://registry.yarnpkg.com/regexpu-core/-/regexpu-core-6.5.5.tgz#f92c826892d4b10e58e7e2df9b2f65e524a9f31e"
+  integrity sha512-NfnTxZioujrDAhcN0V+sBehScLHgt43JdRJzgoWbo+cJ4SxTvbFd4juBAUNfbVJqi+e1HCJhDiUOsSvXpbqy4Q==
   dependencies:
     regenerate "^1.5.0"
     regenerate-unicode-properties "^10.3.0"
     regjsgen "^0.8.0"
-    regjsparser "^0.14.0"
+    regjsparser "^1.0.1"
     unicode-match-property-ecmascript "^2.0.0"
     unicode-match-property-value-ecmascript "^2.2.1"
 
@@ -8550,10 +8550,10 @@ regjsgen@^0.8.0:
   resolved "https://registry.yarnpkg.com/regjsgen/-/regjsgen-0.8.0.tgz#df23ff26e0c5b300a6470cad160a9d090c3a37ab"
   integrity sha512-RvwtGe3d7LvWiDQXeQw8p5asZUmfU1G/l6WbUXeHta7Y2PEIvBTwH6E2EfmYUK8pxcxEdEmaomqyp0vZZ7C+3Q==
 
-regjsparser@^0.14.0:
-  version "0.14.1"
-  resolved "https://registry.yarnpkg.com/regjsparser/-/regjsparser-0.14.1.tgz#469ce0ebbca0e8309350e132e132a066e90262bc"
-  integrity sha512-IeYboCLG1KBNRksrZQIZ1SV5KVWZiR0ikFokOcA0n63vLvlaFvCsfxN+fd4aXwL0KW3YD+ByRzIgo9ZAHdbldw==
+regjsparser@^1.0.1:
+  version "1.0.1"
+  resolved "https://registry.yarnpkg.com/regjsparser/-/regjsparser-1.0.1.tgz#71e384421861f08be46a5232059c833239fa541b"
+  integrity sha512-ZBYo+KTM71P9fdt2tN1WQKGxx0r0VJ/UrVzBAN/x+gLxU8h+jA5D4Alhc66PkrNk/Ii3wP4rcZ1F3M98qxWnDQ==
   dependencies:
     jsesc "~3.1.0"
 
