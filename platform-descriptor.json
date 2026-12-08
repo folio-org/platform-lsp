@@ -1,7 +1,7 @@
 {
   "name": "FOLIO LSP",
   "description": "FOLIO LSP (Library Services Platform) is a set of microservices and applications that provide a complete library management system.",
-  "version": "R1-2027-SNAPSHOT.100200000003524",
+  "version": "R1-2027-SNAPSHOT.100200000003528",
   "eureka-components": [
     {
       "name": "folio-kong",
@@ -9,7 +9,7 @@
     },
     {
       "name": "folio-apisix",
-      "version": "0.1.0-SNAPSHOT.6"
+      "version": "3.18.0-SNAPSHOT.8"
     },
     {
       "name": "folio-keycloak",
@@ -17,19 +17,19 @@
     },
     {
       "name": "folio-module-sidecar",
-      "version": "4.1.0-SNAPSHOT.2524"
+      "version": "4.1.0-SNAPSHOT.2563"
     },
     {
       "name": "mgr-applications",
-      "version": "4.1.0-SNAPSHOT.2506"
+      "version": "4.1.0-SNAPSHOT.2514"
     },
     {
       "name": "mgr-tenants",
-      "version": "4.1.0-SNAPSHOT.2286"
+      "version": "4.1.0-SNAPSHOT.2297"
     },
     {
       "name": "mgr-tenant-entitlements",
-      "version": "4.1.0-SNAPSHOT.2705"
+      "version": "4.1.0-SNAPSHOT.2727"
     }
   ],
   "applications": {
