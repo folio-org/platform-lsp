@@ -25,7 +25,7 @@
     },
     {
       "name": "mgr-applications",
-      "version": "latest",
+      "version": "4.1.0-SNAPSHOT.2489",
       "preRelease": "only"
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "name": "mgr-tenant-entitlements",
-      "version": "latest",
+      "version": "4.1.0-SNAPSHOT.2622",
       "preRelease": "only"
     }
   ],
