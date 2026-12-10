@@ -80,16 +80,19 @@ runs:
 
     - name: Validate required files
       shell: bash
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+        CONFIG_PATH: ${{ inputs.config_path }}
       run: |
         echo "::group::Validating required files"
         set -euo pipefail
 
         # Make scripts executable in one operation
-        action_path="${{ github.action_path }}"
+        action_path="$ACTION_PATH"
         chmod +x "$action_path"/{validate-files,collect-files,create-archive}.sh
 
         # Run validation with error handling
-        if ! "$action_path/validate-files.sh" "${{ inputs.config_path }}"; then
+        if ! "$action_path/validate-files.sh" "$CONFIG_PATH"; then
           echo "::error::File validation failed"
           exit 1
         fi
@@ -97,14 +100,18 @@ runs:
 
     - name: Collect application descriptors
       shell: bash
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+        DESCRIPTOR_PATH: ${{ inputs.descriptor_path }}
+        FAR_URL: ${{ inputs.far_url }}
       run: |
         echo "::group::Collecting application descriptors from FAR"
         set -euo pipefail
-        
-        action_path="${{ github.action_path }}"
+
+        action_path="$ACTION_PATH"
         python3 "$action_path/collect_descriptors.py" \
-          "${{ inputs.descriptor_path }}" \
-          "${{ inputs.far_url }}" || {
+          "$DESCRIPTOR_PATH" \
+          "$FAR_URL" || {
           echo "::error::Failed to collect descriptors"
           exit 1
         }
@@ -114,13 +121,17 @@ runs:
     - name: Collect platform files and create archive
       id: create-archive
       shell: bash
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+        CONFIG_PATH: ${{ inputs.config_path }}
+        RELEASE_TAG: ${{ inputs.release_tag }}
       run: |
         echo "::group::Collecting platform files and creating archive"
         set -euo pipefail
-        
-        action_path="${{ github.action_path }}"
-        config_path="${{ inputs.config_path }}"
-        release_tag="${{ inputs.release_tag }}"
+
+        action_path="$ACTION_PATH"
+        config_path="$CONFIG_PATH"
+        release_tag="$RELEASE_TAG"
 
         # Collect platform files
         "$action_path/collect-files.sh" "$config_path" || {

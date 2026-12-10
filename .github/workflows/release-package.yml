@@ -91,15 +91,19 @@ jobs:
 
       - name: Upload and verify release artifacts
         shell: bash
+        env:
+          ARCHIVE_PATH: ${{ steps.create-artifact.outputs.archive_path }}
+          ARCHIVE_SIZE: ${{ steps.create-artifact.outputs.archive_size }}
+          SHA256_CHECKSUM: ${{ steps.create-artifact.outputs.sha256_checksum }}
         run: |
           echo "::group::Uploading archive to release"
-          
+
           # Set variables once
-          archive_path="${{ steps.create-artifact.outputs.archive_path }}"
+          archive_path="$ARCHIVE_PATH"
           archive_name=$(basename "$archive_path")
           checksum_file="${archive_path}.sha256"
-          archive_size="${{ steps.create-artifact.outputs.archive_size }}"
-          sha256_checksum="${{ steps.create-artifact.outputs.sha256_checksum }}"
+          archive_size="$ARCHIVE_SIZE"
+          sha256_checksum="$SHA256_CHECKSUM"
 
           # Create checksum file
           echo "${sha256_checksum}  ${archive_name}" > "$checksum_file"
@@ -128,6 +132,13 @@ jobs:
 
       - name: Post summary
         if: always()
+        env:
+          WORKFLOW_NAME: ${{ github.workflow }}
+          RUN_ID: ${{ github.run_id }}
+          ARTIFACT_OUTCOME: ${{ steps.create-artifact.outcome }}
+          ARCHIVE_PATH: ${{ steps.create-artifact.outputs.archive_path }}
+          ARCHIVE_SIZE: ${{ steps.create-artifact.outputs.archive_size }}
+          SHA256_CHECKSUM: ${{ steps.create-artifact.outputs.sha256_checksum }}
         run: |
           # Generate summary in a single operation
           {
@@ -135,25 +146,25 @@ jobs:
             echo ""
             echo "### Release Information"
             echo "- **Tag**: $RELEASE_TAG"
-            echo "- **Workflow**: ${{ github.workflow }}"
-            echo "- **Run ID**: ${{ github.run_id }}"
+            echo "- **Workflow**: $WORKFLOW_NAME"
+            echo "- **Run ID**: $RUN_ID"
             echo ""
-            
-            if [[ "${{ steps.create-artifact.outcome }}" == "success" ]]; then
-              archive_size="${{ steps.create-artifact.outputs.archive_size }}"
+
+            if [[ "$ARTIFACT_OUTCOME" == "success" ]]; then
+              archive_size="$ARCHIVE_SIZE"
               archive_size_mb=$((archive_size / 1024 / 1024))
               archive_size_kb=$((archive_size / 1024))
-              
+
               echo "### ✅ Artifact Creation Successful"
-              echo "- **Archive**: $(basename '${{ steps.create-artifact.outputs.archive_path }}')"
-              
+              echo "- **Archive**: $(basename "$ARCHIVE_PATH")"
+
               if [[ $archive_size_mb -lt 1 ]]; then
                 echo "- **Size**: ${archive_size_kb}KB"
               else
                 echo "- **Size**: ${archive_size_mb}MB"
               fi
-              
-              echo "- **SHA256**: \`${{ steps.create-artifact.outputs.sha256_checksum }}\`"
+
+              echo "- **SHA256**: \`$SHA256_CHECKSUM\`"
             else
               echo "### ❌ Artifact Creation Failed"
               echo "Check the job logs for detailed error information."

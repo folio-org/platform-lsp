@@ -133,29 +133,31 @@ Version Evolution:
 
 ## 🔄 Eureka CI Flow Integration
 
-The platform-lsp repository is central to the **Eureka CI flow** as documented in the [CI flow [release]](https://folio-org.atlassian.net/wiki/spaces/FOLIJET/pages/887488514/CI+flow+release):
+The platform-lsp repository is central to the **Eureka CI flow** as documented in the [CI flow [release]](https://folio-org.atlassian.net/wiki/spaces/FOLIJET/pages/887488514/CI+flow+release).
+
+The workflows that implement it live in [kitfox-github](https://github.com/folio-org/kitfox-github) as `.github/workflows/platform-*.yml`. See the [Platform CI Documentation Index](https://github.com/folio-org/kitfox-github/blob/master/.github/docs/platform/README.md) and [.github/CI.md](.github/CI.md) for what stays in this repository.
 
 ### Scan Flow (Automated)
 - **Purpose**: Continuously monitor for component updates
-- **Trigger**: Scheduled/automated
+- **Trigger**: Hourly; this repository's `release-scan.yml` calls kitfox-github `platform-release-scan.yml`
 - **Action**: Updates platform descriptor with latest available versions
-- **Output**: Pull requests with version updates
+- **Output**: Pull requests or direct commits with version updates, as `.github/update-config.yml` sets per branch
 
 ### Pull Request Update Flow
 - **Purpose**: Validate platform descriptor changes
-- **Trigger**: PR creation/update
-- **Action**: Runs validation, builds, and tests
+- **Trigger**: PR creation/update; the webhook listener dispatches kitfox-github `platform-release-pr-check.yml`. Merge groups are checked by `platform-merge-queue-check.yml`
+- **Action**: Runs validation and the Stripes build, and reports the `eureka-ci/release-platform-validation` check
 - **Output**: Validated platform state or failure notifications
 
-### Pull Request Merge Flow  
+### Pull Request Merge Flow
 - **Purpose**: Finalize platform state updates
 - **Trigger**: PR approval and merge
-- **Action**: Commits new platform state, creates tags
+- **Action**: Merges the new platform state; kitfox-github `platform-post-merge-flow.yml` deletes the merged update branch. Release archives are built by this repository's `release-package.yml` when a GitHub release is created
 - **Output**: Updated platform releases and notifications
 
 ### Release Preparation Flow
 - **Purpose**: Coordinate release across all applications
-- **Trigger**: Manual (Kitfox team)
+- **Trigger**: Manual `workflow_dispatch` of kitfox-github `platform-release-preparation.yml` (Kitfox team)
 - **Action**: Creates release branches and coordinates application updates
 - **Output**: Complete platform release preparation
 
@@ -213,7 +215,7 @@ Platform-lsp enables **FOLIO's Eureka implementation** by:
 - **⚡ Enabling Eureka Features**: Orchestrates enhanced microservices architecture with sidecars, Kong, and Keycloak
 - **🔄 Supporting CI/CD**: Integrates with automated scanning, validation, and release processes
 - **📦 Ensuring Consistency**: Provides reproducible platform deployments through versioned artifacts
-- **🛡️ Maintaining Security**: Team-based authorization for critical platform operations
+- **🛡️ Maintaining Security**: Critical platform operations run from kitfox-github, where only the Kitfox team and organization admins can run workflows
 
 ---
 
@@ -221,5 +223,6 @@ Platform-lsp enables **FOLIO's Eureka implementation** by:
 - [Platform Descriptor](/platform-descriptor.json) 
 - [Eureka Architecture](https://folio-org.atlassian.net/wiki/spaces/FOLIJET/pages/156368911/Eureka+Namespace+Architecture)
 - [CI Flow Documentation](https://folio-org.atlassian.net/wiki/spaces/FOLIJET/pages/887488514/CI+flow+release)
+- [Platform CI Workflows (kitfox-github)](https://github.com/folio-org/kitfox-github/blob/master/.github/docs/platform/README.md)
 - [Release Artifacts](https://folio-org.atlassian.net/wiki/spaces/FOLIJET/pages/889389109/Artifacts+release)
 - [FOLIO Documentation](https://wiki.folio.org)

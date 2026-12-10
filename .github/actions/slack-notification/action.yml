@@ -44,11 +44,15 @@ runs:
     - name: Prepare notification data
       id: prepare-data
       shell: bash
+      env:
+        OPERATION_STATUS: ${{ inputs.operation_status }}
+        ARCHIVE_SIZE: ${{ inputs.archive_size }}
+        EVENT_NAME: ${{ github.event_name }}
       run: |
         set -euo pipefail
-        
+
         # Determine colors and emojis based on status
-        case "${{ inputs.operation_status }}" in
+        case "$OPERATION_STATUS" in
           "success")
             echo "color=good" >> "$GITHUB_OUTPUT"
             echo "emoji=✅" >> "$GITHUB_OUTPUT"
@@ -72,9 +76,9 @@ runs:
         esac
         
         # Format archive size
-        if [[ -n "${{ inputs.archive_size }}" && "${{ inputs.archive_size }}" != "N/A" ]]; then
-          archive_size_mb=$(( ${{ inputs.archive_size }} / 1024 / 1024 ))
-          archive_size_kb=$(( ${{ inputs.archive_size }} / 1024 ))
+        if [[ "$ARCHIVE_SIZE" =~ ^[0-9]+$ ]]; then
+          archive_size_mb=$(( ARCHIVE_SIZE / 1024 / 1024 ))
+          archive_size_kb=$(( ARCHIVE_SIZE / 1024 ))
           
           # Show KB for archives smaller than 1MB, MB otherwise
           if [[ $archive_size_mb -lt 1 ]]; then
@@ -87,7 +91,7 @@ runs:
         fi
         
         # Determine trigger type
-        if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+        if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
           echo "trigger_type=Manual" >> "$GITHUB_OUTPUT"
         else
           echo "trigger_type=Release Created" >> "$GITHUB_OUTPUT"

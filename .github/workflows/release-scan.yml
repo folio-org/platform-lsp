@@ -19,52 +19,18 @@ on:
   #   paths:
   #     - 'platform-descriptor.json'
 
-concurrency:
-  group: platform-scan-${{ github.event_name == 'schedule' && 'scheduled' || github.ref }}
-  cancel-in-progress: false
-
-permissions:
-  contents: write
-  pull-requests: write
+permissions: {}
 
 jobs:
-  get-config:
-    name: Get Configuration
-    runs-on: ubuntu-latest
-    outputs:
-      branches: ${{ steps.get-config.outputs.branches }}
-      branch_count: ${{ steps.get-config.outputs.branch_count }}
-      pr_reviewers: ${{ steps.get-config.outputs.pr_reviewers }}
-      pr_labels: ${{ steps.get-config.outputs.pr_labels }}
-      branch_config: ${{ steps.get-config.outputs.branch_config }}
-    steps:
-      - name: Get Update Configuration
-        id: get-config
-        uses: folio-org/kitfox-github/.github/actions/get-update-config@master
-        with:
-          repo: ${{ github.repository }}
-          branch: master
-          github_token: ${{ github.token }}
-
-  update-branches:
-    name: Update ${{ matrix.branch }}
-    needs: get-config
-    if: needs.get-config.outputs.branch_count > 0
-    strategy:
-      matrix:
-        include: ${{ fromJson(needs.get-config.outputs.branch_config) }}
-      fail-fast: false
-      max-parallel: 3
-    uses: ./.github/workflows/release-update.yml
+  release-scan:
+    name: Release Scan
+    permissions:
+      contents: write
+      pull-requests: write
+    uses: folio-org/kitfox-github/.github/workflows/platform-release-scan.yml@master
     with:
-      release_branch: ${{ matrix.branch }}
-      update_branch: ${{ matrix.update_branch }}
-      need_pr: ${{ matrix.need_pr }}
-      pre_release: ${{ matrix.pre_release }}
-      descriptor_build_offset: ${{ matrix.descriptor_build_offset }}
-      yarn_lock_update: ${{ matrix.yarn_lock_update }}
-      skip_interface_validation: ${{ matrix.skip_interface_validation }}
       dry_run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
-      pr_reviewers: ${{ needs.get-config.outputs.pr_reviewers }}
-      pr_labels: ${{ needs.get-config.outputs.pr_labels }}
-    secrets: inherit
+    secrets:
+      DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+      DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+      EUREKA_CI_SLACK_BOT_TOKEN: ${{ secrets.EUREKA_CI_SLACK_BOT_TOKEN }}
