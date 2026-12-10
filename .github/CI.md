@@ -9,7 +9,7 @@ The CI for platform-lsp lives in [`folio-org/kitfox-github`](https://github.com/
 
 | Workflows (kitfox-github) | Trigger | Runs in |
 |---------------------------|---------|---------|
-| `platform-release-scan.yml` → `platform-release-update.yml` → `platform-release-update-flow.yml` | This repository's `release-scan.yml` (hourly cron and manual dispatch) | platform-lsp, with its `github.token` |
+| `platform-release-update.yml` → `platform-release-update-flow.yml` | This repository's `release-scan.yml` (hourly cron and manual dispatch), one call per configured branch | platform-lsp, with its `github.token` |
 | `platform-release-pr-check.yml`, `platform-merge-queue-check.yml`, `platform-post-merge-flow.yml` | Webhook listener dispatch on platform-lsp pull request, check and merge group events | kitfox-github, with a Eureka CI App token scoped to platform-lsp |
 | `platform-application-update.yml`, `platform-release-preparation.yml`, `platform-post-release-bump.yml`, `platform-toggle-app-workflow.yml` | Manual `workflow_dispatch` | kitfox-github |
 
@@ -19,7 +19,7 @@ Only the Kitfox team and organization admins can run workflows in kitfox-github.
 
 | File | Purpose |
 |------|---------|
-| [`workflows/release-scan.yml`](workflows/release-scan.yml) | Thin caller of kitfox-github `platform-release-scan.yml`. Runs hourly and on manual dispatch (`dry_run` input) |
+| [`workflows/release-scan.yml`](workflows/release-scan.yml) | Reads the branches from `update-config.yml` and calls kitfox-github `platform-release-update.yml` for each of them. Runs hourly and on manual dispatch (`dry_run` input) |
 | [`workflows/release-package.yml`](workflows/release-package.yml) | Builds and uploads the platform release archive when a GitHub release is created. See [Release Package Flow](docs/release-package-flow.md) |
 | [`actions/folio-release-creator`](actions/folio-release-creator/) | Collects application descriptors from FAR and platform files into the release archive |
 | [`actions/slack-notification`](actions/slack-notification/) | Slack notification for `release-package.yml` |
@@ -29,7 +29,7 @@ Only the Kitfox team and organization admins can run workflows in kitfox-github.
 
 ## release-scan.yml
 
-The caller sets `permissions: {}` at the top level. The single job grants `contents: write` and `pull-requests: write` and calls `folio-org/kitfox-github/.github/workflows/platform-release-scan.yml@master`. Commits and pull requests are made by `github-actions[bot]`. This repository holds no GitHub App key.
+The workflow sets `permissions: {}` at the top level. The `get-config` job reads `update-config.yml` with `contents: read`. The `update-branches` matrix job, `Update <branch>`, grants `contents: write` and `pull-requests: write` and calls `folio-org/kitfox-github/.github/workflows/platform-release-update.yml@master` for each configured branch. The matrix stays in this workflow, so the run page shows one group per branch. Commits are authored by `eureka-ci[bot]`, pull requests are opened by `github-actions[bot]`. This repository holds no GitHub App key.
 
 Secrets passed explicitly by the caller:
 
