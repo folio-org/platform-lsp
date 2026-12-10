@@ -35,7 +35,7 @@ branches:
       yarn_lock_update: "always"
       deployment:
         enabled: true
-        jenkins_job: "folioScheduledProvisioning/createDailySnapshotEureka"
+        jenkins_job: "schedule/createDailySnapshotEureka"
         ref_parameter: "PLATFORM_BRANCH"
         poll_interval_seconds: 60
         timeout_minutes: 280
