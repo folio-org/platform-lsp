@@ -12,9 +12,10 @@ The platform workflows and their actions now live in kitfox-github. platform-lsp
 its own context, and holds no GitHub App key.
 
 - Moved to kitfox-github `.github/workflows/`:
-  - `release-scan.yml` → `platform-release-scan.yml` (`workflow_call`), `release-update.yml` →
-    `platform-release-update.yml`, `release-update-flow.yml` → `platform-release-update-flow.yml`. The chain runs
-    in platform-lsp context with `github.token`; commits and pull requests are made by `github-actions[bot]`.
+  - `release-update.yml` → `platform-release-update.yml` (`workflow_call`), `release-update-flow.yml` →
+    `platform-release-update-flow.yml`. The chain runs
+    in platform-lsp context with `github.token`; commits are authored by `eureka-ci[bot]`, pull requests are
+    opened by `github-actions[bot]`.
   - `release-pr-check.yml` → `platform-release-pr-check.yml`, `merge-queue-check.yml` →
     `platform-merge-queue-check.yml`, `post-merge-flow.yml` → `platform-post-merge-flow.yml`. The webhook listener
     dispatches them in kitfox-github. They check out `folio-org/platform-lsp` and use a Eureka CI App token scoped
@@ -29,8 +30,8 @@ its own context, and holds no GitHub App key.
 - The moved workflows validate their inputs. `platform-release-update-flow.yml` reads FAR from the `FAR_URL`
   variable, which must be an `https` URL.
 - Stays in platform-lsp:
-  - `release-scan.yml`: a thin caller of `platform-release-scan.yml`, hourly and on manual dispatch, with
-    `permissions: {}` and explicit secrets `DOCKERHUB_USERNAME`, `DOCKERHUB_TOKEN`, `EUREKA_CI_SLACK_BOT_TOKEN`.
+  - `release-scan.yml`: reads the branches from `update-config.yml` and calls `platform-release-update.yml` for
+    each of them, hourly and on manual dispatch, with `permissions: {}` and explicit secrets `DOCKERHUB_USERNAME`, `DOCKERHUB_TOKEN`, `EUREKA_CI_SLACK_BOT_TOKEN`.
   - `release-package.yml` with the `folio-release-creator` and `slack-notification` actions, and
     `docs/release-package-flow.*`.
   - `.github/update-config.yml` and `.github/templates/update-config.yml.template`.

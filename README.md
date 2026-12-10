@@ -139,7 +139,7 @@ The workflows that implement it live in [kitfox-github](https://github.com/folio
 
 ### Scan Flow (Automated)
 - **Purpose**: Continuously monitor for component updates
-- **Trigger**: Hourly; this repository's `release-scan.yml` calls kitfox-github `platform-release-scan.yml`
+- **Trigger**: Hourly; this repository's `release-scan.yml` calls kitfox-github `platform-release-update.yml` for each configured branch
 - **Action**: Updates platform descriptor with latest available versions
 - **Output**: Pull requests or direct commits with version updates, as `.github/update-config.yml` sets per branch
 
