@@ -2535,9 +2535,9 @@
     yargs "^18.2.0"
 
 "@folio/stripes-components@^13.0.0":
-  version "13.1.1099000000002023"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-components/-/stripes-components-13.1.1099000000002023.tgz#f188d84c2c0a6b311fb9bcd9f744108f282d4f9a"
-  integrity sha512-6QdxZRCMPvWkOWko8V/Di+DGF1sG6M4WpM4aX4VwVI2ZOZO4YIMx0ZLcYTJI2doC1WkN3iwG6BlgIY44ZDubNg==
+  version "13.1.1099000000002034"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-components/-/stripes-components-13.1.1099000000002034.tgz#68700ec3342f80311f8ca431965f1ef574e007bd"
+  integrity sha512-Tp3MMJBwqqK/WhVfkGRdC8jMYPR2kjv902NlpD94KoONBBETar13+e2QJ47xiLUd6xOSNYHK51fwtuXJ7tfwGA==
   dependencies:
     "@tiptap/core" "^3.31.3"
     "@tiptap/extension-text-align" "^3.31.3"
@@ -2721,9 +2721,9 @@
     prop-types "^15.7.2"
 
 "@folio/stripes-smart-components@^10.0.0":
-  version "10.1.1099000000000916"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-smart-components/-/stripes-smart-components-10.1.1099000000000916.tgz#75d4e7339d359ccb15afedd69a0ecb8cc54da966"
-  integrity sha512-BKKrTNZBS/BLp6PmfwpgdgHhmDjpXhmLH8V7qyV2GzT2GCgTQp1G2JpY7hDEKJT5YoMhp/6qwRkucapxIwkhCQ==
+  version "10.1.1099000000000931"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-smart-components/-/stripes-smart-components-10.1.1099000000000931.tgz#6e9a4faf647d563bd9618abec5943331cd052fec"
+  integrity sha512-jNVPEMKK9pSr2bmVckc3m83SCBuedQv1uNwq2MItR02DBTWUvn2wIHsvqXtjOMcHDTQv3Qw/B3jyl6LZ8D3XpQ==
   dependencies:
     "@babel/runtime" "^7.28.6"
     "@rehooks/local-storage" "^2.4.4"
