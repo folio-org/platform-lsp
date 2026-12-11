@@ -1,10 +1,10 @@
 name: Release Update Scheduler
 
-run-name: Release update scheduler ${{ github.event_name == 'workflow_dispatch' && '[manual]' || '' }}
+run-name: Release update scheduler ${{ github.event_name == 'workflow_dispatch' && (github.actor == 'eureka-ci[bot]' && '[triggered]' || '[manual]') || '' }}
 
 on:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '0 22 * * *'
 
   workflow_dispatch:
     inputs:
@@ -20,7 +20,7 @@ on:
   #     - 'platform-descriptor.json'
 
 concurrency:
-  group: platform-scan-${{ github.event_name == 'schedule' && 'scheduled' || github.ref }}
+  group: platform-scan
   cancel-in-progress: false
 
 permissions: {}
