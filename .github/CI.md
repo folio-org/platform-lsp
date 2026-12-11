@@ -9,7 +9,7 @@ The CI for platform-lsp lives in [`folio-org/kitfox-github`](https://github.com/
 
 | Workflows (kitfox-github) | Trigger | Runs in |
 |---------------------------|---------|---------|
-| `platform-release-update.yml` → `platform-release-update-flow.yml` | This repository's `release-scan.yml` (hourly cron and manual dispatch), one call per configured branch | platform-lsp, with its `github.token` |
+| `platform-release-update.yml` → `platform-release-update-flow.yml` | This repository's `release-scan.yml` (new component or application version, daily cron, manual dispatch), one call per configured branch | platform-lsp, with its `github.token` |
 | `platform-release-pr-check.yml`, `platform-merge-queue-check.yml`, `platform-post-merge-flow.yml` | Webhook listener dispatch on platform-lsp pull request, check and merge group events | kitfox-github, with a Eureka CI App token scoped to platform-lsp |
 | `platform-application-update.yml`, `platform-release-preparation.yml`, `platform-post-release-bump.yml`, `platform-toggle-app-workflow.yml` | Manual `workflow_dispatch` | kitfox-github |
 
@@ -19,7 +19,7 @@ Only the Kitfox team and organization admins can run workflows in kitfox-github.
 
 | File | Purpose |
 |------|---------|
-| [`workflows/release-scan.yml`](workflows/release-scan.yml) | Reads the branches from `update-config.yml` and calls kitfox-github `platform-release-update.yml` for each of them. Runs hourly and on manual dispatch (`dry_run` input) |
+| [`workflows/release-scan.yml`](workflows/release-scan.yml) | Reads the branches from `update-config.yml` and calls kitfox-github `platform-release-update.yml` for each of them. Started by kitfox-github `platform-update-router.yml` when a Eureka component or an application has a new version, daily by cron, and manually (`dry_run` input) |
 | [`workflows/release-package.yml`](workflows/release-package.yml) | Builds and uploads the platform release archive when a GitHub release is created. See [Release Package Flow](docs/release-package-flow.md) |
 | [`actions/folio-release-creator`](actions/folio-release-creator/) | Collects application descriptors from FAR and platform files into the release archive |
 | [`actions/slack-notification`](actions/slack-notification/) | Slack notification for `release-package.yml` |

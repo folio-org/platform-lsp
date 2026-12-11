@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+### Changed - RANCHER-3233: new component and application versions start the platform update
+
+- `release-scan.yml` is started by kitfox-github `platform-update-router.yml` when a Eureka component or an
+  application listed on an enabled branch has a new version. The schedule becomes daily and stays as a fallback.
+- All scans share one concurrency group, so a scheduled and a triggered scan no longer run at the same time.
+- The run name shows `[triggered]` or `[manual]`.
+
 ### Changed - RANCHER-3250: platform CI moves to kitfox-github
 
 The platform workflows and their actions now live in kitfox-github. platform-lsp keeps only what must run in

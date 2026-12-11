@@ -138,8 +138,8 @@ The platform-lsp repository is central to the **Eureka CI flow** as documented i
 The workflows that implement it live in [kitfox-github](https://github.com/folio-org/kitfox-github) as `.github/workflows/platform-*.yml`. See the [Platform CI Documentation Index](https://github.com/folio-org/kitfox-github/blob/master/.github/docs/platform/README.md) and [.github/CI.md](.github/CI.md) for what stays in this repository.
 
 ### Scan Flow (Automated)
-- **Purpose**: Continuously monitor for component updates
-- **Trigger**: Hourly; this repository's `release-scan.yml` calls kitfox-github `platform-release-update.yml` for each configured branch
+- **Purpose**: Update the platform when its components or applications change
+- **Trigger**: A new version of a Eureka component or an application, plus a daily check; this repository's `release-scan.yml` calls kitfox-github `platform-release-update.yml` for each configured branch
 - **Action**: Updates platform descriptor with latest available versions
 - **Output**: Pull requests or direct commits with version updates, as `.github/update-config.yml` sets per branch
 
