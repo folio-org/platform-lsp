@@ -1910,15 +1910,15 @@
     react-router-prop-types "^1.0.4"
 
 "@folio/linked-data@^2.0.5":
-  version "2.0.4099000000002753"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/linked-data/-/linked-data-2.0.4099000000002753.tgz#3852891327a52dc9da20323ba1f65606b9513c1b"
-  integrity sha512-7yadlMLxVH3GRqn/PttmS74YiOBMBhP9kaBb0eW+pWXEzZzH4IIsPIz0HC8zGOq9dIsoJS7fT8mWoY0IF09KXA==
+  version "2.0.4099000000002756"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/linked-data/-/linked-data-2.0.4099000000002756.tgz#181d19958b174e260ea1fef59f28af8acf7d839b"
+  integrity sha512-ns36ylCd6AG+3xzaXKcmVSnvHb5P0rHhE7LhEL4wQX6hUS1jmUe/EwmW1dI7Pt/+gJzp44PK/zlWtHsnwl+cNw==
   dependencies:
     "@dnd-kit/core" "^6.3.1"
     "@dnd-kit/modifiers" "^9.0.0"
     "@dnd-kit/sortable" "^10.0.0"
     "@dnd-kit/utilities" "^3.2.2"
-    "@tanstack/react-query" "^5.108.4"
+    "@tanstack/react-query" "^5.108.7"
     classnames "^2.5.1"
     focus-trap-react "^12.0.4"
     lodash "^4.17.21"
@@ -3711,7 +3711,7 @@
   resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.7.tgz#f9befacaf83c5f12a49032cf323ba93d9762d29b"
   integrity sha512-xtKF9iDnfshAv9PCytGLAjt7CmZASPhDLa+7CacrrvvAo4ZEMyIlYxM0hcXHsWjoMzbLuPlqcgungQibpaDsyA==
 
-"@tanstack/react-query@^5.108.4":
+"@tanstack/react-query@^5.108.7":
   version "5.108.7"
   resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.108.7.tgz#c1beb20b40147412b8bf77b5e3109330c199768e"
   integrity sha512-vM3UWn7Q+0GYWrYl3ijwJMr6M77tbZfxNZjnsgT2yYAbr3D5jL7JqfLS/yWCICeAc3TWLCIvshTxH0i3+vqL5A==
