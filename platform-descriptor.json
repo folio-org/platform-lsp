@@ -36,7 +36,7 @@
       },
       {
         "name": "app-platform-minimal",
-        "version": "2.1.26"
+        "version": "2.1.27"
       }
     ],
     "optional": [
@@ -154,7 +154,7 @@
       },
       {
         "name": "app-reporting",
-        "version": "1.5.1"
+        "version": "1.5.2"
       },
       {
         "name": "app-rtac",
