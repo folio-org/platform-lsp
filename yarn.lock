@@ -1656,9 +1656,9 @@
     react-query "^3.38.1"
 
 "@folio/eholdings@>=1.1.0":
-  version "11.2.1099000000000943"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/eholdings/-/eholdings-11.2.1099000000000943.tgz#1e7a8e765c46f7e400fb632cd6b55c5c93f5f868"
-  integrity sha512-MEho2N4e7W7dKSSEJ/YJV86I+W442BOmnoUQrqP6TU2mkohjoq2VSswGyNTYMlQs6Wo6lbrmCWFGxGzP1ixWig==
+  version "11.2.1099000000000948"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/eholdings/-/eholdings-11.2.1099000000000948.tgz#1bab6d66662ee1124c8889ae466b359f82adc97e"
+  integrity sha512-2J5VEoml3q1neuuC8Nd7p2z5KT6zYwVX44hShJQdOt6ayzNuS3a5U0rVQ1wgkFf6sSnogZEo19Fc7nmrxmcQCg==
   dependencies:
     classnames "^2.2.5"
     currency-symbol-map "^4.0.4"
