@@ -7829,7 +7829,7 @@ prosemirror-tables@^1.8.5:
     prosemirror-transform "^1.10.5"
     prosemirror-view "^1.41.4"
 
-prosemirror-transform@^1.0.0, prosemirror-transform@^1.1.0, prosemirror-transform@^1.10.2, prosemirror-transform@^1.10.5, prosemirror-transform@^1.12.2, prosemirror-transform@^1.7.3:
+prosemirror-transform@^1.0.0, prosemirror-transform@^1.1.0, prosemirror-transform@^1.10.2, prosemirror-transform@^1.10.5, prosemirror-transform@^1.12.2, prosemirror-transform@^1.13.0, prosemirror-transform@^1.7.3:
   version "1.13.0"
   resolved "https://registry.yarnpkg.com/prosemirror-transform/-/prosemirror-transform-1.13.0.tgz#8e04c8a2079399f4e3e89a3f8a6746d1391994d5"
   integrity sha512-vWI7Z5+bhUhc7Ntx4zLAUKKUMTMBEFtDXLU33fiWqOcyq3TMZhB0TRtQwWVVJPf45rGAB6DRxc26EJa+PaGdAA==
@@ -7837,13 +7837,13 @@ prosemirror-transform@^1.0.0, prosemirror-transform@^1.1.0, prosemirror-transfor
     prosemirror-model "^1.21.0"
 
 prosemirror-view@^1.0.0, prosemirror-view@^1.1.0, prosemirror-view@^1.27.0, prosemirror-view@^1.31.0, prosemirror-view@^1.41.4, prosemirror-view@^1.42.6:
-  version "1.44.3"
-  resolved "https://registry.yarnpkg.com/prosemirror-view/-/prosemirror-view-1.44.3.tgz#d38cbbcbc0cc2a61f65e0d8ef0dc5e37c4a6d112"
-  integrity sha512-LwbCCaUUVoIPMIcux3uan/52h4OK02wRzFBEBw4odpgcMgKDfnF/UZKdx56FztMCEfiN+gzLTYvYoacCutQrhw==
+  version "1.44.4"
+  resolved "https://registry.yarnpkg.com/prosemirror-view/-/prosemirror-view-1.44.4.tgz#d579a56cd8de9098f0b926255f701112070dc86d"
+  integrity sha512-en23VTenVnc5O2Mes9akMWcwuzVBSP32RLqRVH9n/aHqiVuz1dkQdDBPuE+S20HLVe7C2n66rrCgFBoHzJ7fOg==
   dependencies:
     prosemirror-model "^1.25.12"
     prosemirror-state "^1.0.0"
-    prosemirror-transform "^1.1.0"
+    prosemirror-transform "^1.13.0"
 
 proxy-addr@~2.0.7:
   version "2.0.8"
@@ -8097,9 +8097,9 @@ react-dropzone@^15.0.0:
     prop-types "^15.8.1"
 
 react-dropzone@^20.2.1:
-  version "20.2.2"
-  resolved "https://registry.yarnpkg.com/react-dropzone/-/react-dropzone-20.2.2.tgz#5f7b3f2ec442088fd5a7a737e3ff5870d69eadc8"
-  integrity sha512-Mr5Chk/vtCe0e3LeNMrpq2GDHrl/aNCQrmAfw1kzpJaBt6nMYvyzpFjIt2lUGGOjKpzt9Az9C9YaPyOMBdQFAw==
+  version "20.2.3"
+  resolved "https://registry.yarnpkg.com/react-dropzone/-/react-dropzone-20.2.3.tgz#c53754a2342d19feebadf27067efe629c0cf3102"
+  integrity sha512-FjjKccxEb43zRIgfjeYS7EAhz2FzRXZmql4ypBTSqb3uxW30QaCYCCtjAyYNbRBxCHBtf7lGeoBaunKC7pV+0g==
   dependencies:
     attr-accept "^4.0.1"
     file-selector "^5.0.3"
