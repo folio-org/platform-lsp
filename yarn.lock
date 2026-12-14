@@ -1656,9 +1656,9 @@
     react-query "^3.38.1"
 
 "@folio/eholdings@>=1.1.0":
-  version "11.2.1099000000000948"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/eholdings/-/eholdings-11.2.1099000000000948.tgz#1bab6d66662ee1124c8889ae466b359f82adc97e"
-  integrity sha512-2J5VEoml3q1neuuC8Nd7p2z5KT6zYwVX44hShJQdOt6ayzNuS3a5U0rVQ1wgkFf6sSnogZEo19Fc7nmrxmcQCg==
+  version "11.2.1099000000000953"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/eholdings/-/eholdings-11.2.1099000000000953.tgz#31baaf6ea7df1d99f1b0430251d12b791888882c"
+  integrity sha512-mZ9zbmu+eCLEjzAIYB0MmFQrdk8lZqzuF4jXyRrS8tsoWdzz4pfU77zwpmuF92y/6BAICQb2jZ5lvcz8+KYOBw==
   dependencies:
     classnames "^2.2.5"
     currency-symbol-map "^4.0.4"
@@ -2535,9 +2535,9 @@
     yargs "^18.2.0"
 
 "@folio/stripes-components@^13.0.0":
-  version "13.1.1099000000002034"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-components/-/stripes-components-13.1.1099000000002034.tgz#68700ec3342f80311f8ca431965f1ef574e007bd"
-  integrity sha512-Tp3MMJBwqqK/WhVfkGRdC8jMYPR2kjv902NlpD94KoONBBETar13+e2QJ47xiLUd6xOSNYHK51fwtuXJ7tfwGA==
+  version "13.1.1099000000002040"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-components/-/stripes-components-13.1.1099000000002040.tgz#4000a9f365771a595cb622abfaa50e08f2a7ab4b"
+  integrity sha512-HtsyzIwvwKxiyYE/aIQq83kSz4Fz9cfsAI/0RzuyTM1pNw0bF+QTdymTgyRw1RGj121TvdKZhl4kBy3TgmgZZw==
   dependencies:
     "@tiptap/core" "^3.31.3"
     "@tiptap/extension-text-align" "^3.31.3"
