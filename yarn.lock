@@ -1866,9 +1866,9 @@
     prop-types "^15.6.0"
 
 "@folio/ldp@>=1.1.0":
-  version "3.3.1099000000000377"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/ldp/-/ldp-3.3.1099000000000377.tgz#2c7960e68364790b202ef36fe1c0805ec8c0554d"
-  integrity sha512-n4mV68HM94NPe4tPYGnemlwxETbzJB7heQXiGGCw682puWOFnvj3/x0qnddwTmh1/GVsfMTdtYOC89l9bc3xhw==
+  version "3.3.1099000000000380"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/ldp/-/ldp-3.3.1099000000000380.tgz#eda6cf2003e6decdc9c8b6959401a5b04bdaf77d"
+  integrity sha512-44s/Ter+gJWgSY7aDFij7YPQcAArJCS7fvFAQmoRY9vI1DF9+Fx4dxae4SmwHbCFb3gHxUyPCsK0DTUQmMGeOA==
   dependencies:
     "@e965/xlsx" "^0.20.2"
     chart.js "^2.9.3"
