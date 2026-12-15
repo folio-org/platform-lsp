@@ -1656,9 +1656,9 @@
     react-query "^3.38.1"
 
 "@folio/eholdings@>=1.1.0":
-  version "11.2.1099000000000956"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/eholdings/-/eholdings-11.2.1099000000000956.tgz#6fae241cd084fd808165bb2197e4a61b6df8c68f"
-  integrity sha512-ZMPt9gLgK0sB5LMvUO+QuUkEEZllyTXsjc6EHq/3CxJekZnThQggfpOaY/WT+MYHM9qP6BEhwavowc5wEsFU4Q==
+  version "11.2.1099000000000959"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/eholdings/-/eholdings-11.2.1099000000000959.tgz#19c3fc379bf9780c86c3f3ddcd9e966d5db7f2db"
+  integrity sha512-XPUjgvF9Dwfa2RbbwclFTIVi7IAehxQyNvwOKCPBbhnfGsijxeT25s+c8e7ig9gNa3L5XZRMQfZBRzZKhaOT3A==
   dependencies:
     classnames "^2.2.5"
     currency-symbol-map "^4.0.4"
@@ -2883,9 +2883,9 @@
     uuid "9.0.0"
 
 "@folio/users@>=2.17.0":
-  version "13.1.1099000000001680"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/users/-/users-13.1.1099000000001680.tgz#f004fa1101b76b91af691dec2060ec5ef31dd787"
-  integrity sha512-JsjbM6n3LkN3Gn4sxS5KhuRsqUGp0K2e68Cbh8GxoGTN9u834VHLD417bP2doVnq1meGOIpz+VnQkGotUmaxMQ==
+  version "13.1.1099000000001683"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/users/-/users-13.1.1099000000001683.tgz#3506a23ee3666f9858891f3f10679f6afcf063d7"
+  integrity sha512-rnVirefUGbNyRgih2+jXTJPWQz2ih2+Fu8Kl7npNQ/AP2yvdcp/HmtU7UqfXFxEuOu4266xWUYtexkZgSUaxOA==
   dependencies:
     compressorjs "^1.2.1"
     dompurify "^3.2.0"
