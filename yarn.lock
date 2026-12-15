@@ -1535,9 +1535,9 @@
     lodash "^4.17.21"
 
 "@folio/consortia-settings@>=1.0.0":
-  version "3.2.1099000000000285"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/consortia-settings/-/consortia-settings-3.2.1099000000000285.tgz#f47b0b5fadee6ce4ae977c3bbaf96241e36b36d7"
-  integrity sha512-VMS7ZEwXbdIgxVdI3KieE/TLLRUkrG3tJfDwWI4yjHnoL0KxBDfU6rYbbTwUxv6k55qa9SHKoBTDBsjZzDBptw==
+  version "3.2.1099000000000288"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/consortia-settings/-/consortia-settings-3.2.1099000000000288.tgz#c518b90c0ccd9eff148a474968ef24f9436d415b"
+  integrity sha512-CTGQPNQD1ZATQLLNjfMT+Em6JDS86r7L8mMjIhr9uG+OOAaJrqym979N1V16xLED4zBwMovEfI0TXAmsujtJlQ==
   dependencies:
     "@folio/stripes-acq-components" "~7.2.0"
     "@folio/stripes-authorization-components" "^2.0.0"
