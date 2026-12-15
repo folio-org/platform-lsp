@@ -2387,9 +2387,9 @@
     "@folio/plugin-find-user" "^8.0.0"
 
 "@folio/requests@>=1.4.1":
-  version "13.1.1099000000000512"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/requests/-/requests-13.1.1099000000000512.tgz#de5b13669c0ed913edb0dc6ccee96e9600eeb208"
-  integrity sha512-Gcs0t0gTekRptf41xxoSLvYOzM2SkYOHXp2URAwCsw8uPOUv0k/22SJYWN87VFrdnTDm8sEeg8AV2RJmNwJp5g==
+  version "13.1.1099000000000517"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/requests/-/requests-13.1.1099000000000517.tgz#7dd8702f0e11eee9a3b78dc40fdd5b5362579d29"
+  integrity sha512-GY3n+TQ+a1UonBK5Zc2uhe7lzZhYlCLtQ2zZWymOkGLZCdJVtcRxQ7V5xXJxWgLDdXJAi6zM9awus3kWsVeubg==
   dependencies:
     dompurify "^3.0.9"
     final-form "^4.20.7"
@@ -2883,9 +2883,9 @@
     uuid "9.0.0"
 
 "@folio/users@>=2.17.0":
-  version "13.1.1099000000001657"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/users/-/users-13.1.1099000000001657.tgz#6dec3a53b467f0d4c0d2349e2ae1442f7d74e583"
-  integrity sha512-4WTlMVbhF4c9xpbm8VHhfZp+Btp3FrKcDnDET6mt1BfE1j6SFtmy20DLudvVEXog0Gnp2jvWi42mUwBSy40VEg==
+  version "13.1.1099000000001672"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/users/-/users-13.1.1099000000001672.tgz#c96383f01bf8b27694acc5c15359a66c483ff498"
+  integrity sha512-xcl6q3+bONYvqL0QNu14hltfb6ZDqAxHYfzOcZSQdjQvpcOySuUguFzTWY5IAS6NdqobJDigFywasDqGvdNGtg==
   dependencies:
     compressorjs "^1.2.1"
     dompurify "^3.2.0"
