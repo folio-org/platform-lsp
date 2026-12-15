@@ -2883,9 +2883,9 @@
     uuid "9.0.0"
 
 "@folio/users@>=2.17.0":
-  version "13.1.1099000000001672"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/users/-/users-13.1.1099000000001672.tgz#c96383f01bf8b27694acc5c15359a66c483ff498"
-  integrity sha512-xcl6q3+bONYvqL0QNu14hltfb6ZDqAxHYfzOcZSQdjQvpcOySuUguFzTWY5IAS6NdqobJDigFywasDqGvdNGtg==
+  version "13.1.1099000000001680"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/users/-/users-13.1.1099000000001680.tgz#f004fa1101b76b91af691dec2060ec5ef31dd787"
+  integrity sha512-JsjbM6n3LkN3Gn4sxS5KhuRsqUGp0K2e68Cbh8GxoGTN9u834VHLD417bP2doVnq1meGOIpz+VnQkGotUmaxMQ==
   dependencies:
     compressorjs "^1.2.1"
     dompurify "^3.2.0"
