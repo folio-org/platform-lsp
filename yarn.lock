@@ -1492,9 +1492,9 @@
     "@folio/plugin-find-user" "^8.0.0"
 
 "@folio/circulation-log@>=1.0.0":
-  version "6.2.1099000000000214"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/circulation-log/-/circulation-log-6.2.1099000000000214.tgz#927b7515fce0bd394df553b5433761fe4f85dced"
-  integrity sha512-vCCisTqwzjEF+tjXU6QDsv34GsLhlCf6gWUj5RQi6XaPwlFQmRaP2sSvRy8Um05hNizszcobI9VCWzFa2CC9LA==
+  version "6.2.1099000000000219"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/circulation-log/-/circulation-log-6.2.1099000000000219.tgz#fc4838f614496643f116def2c0f58b8b47ae7cc9"
+  integrity sha512-M6U3qV9r9CK35r2r9D6x9T0pYRLLP3DvrfRx64r+1jz0a+rJ/v+qU2P9J3YExe/Mkts1J+O3sxxXzoajrFPdrw==
   dependencies:
     "@folio/stripes-acq-components" "~7.1.0"
     lodash "^4.17.5"
@@ -5520,9 +5520,9 @@ encodeurl@~2.0.0:
   integrity sha512-mIteYONiEfc4xWf2F1WXovh1c8npzS00vNeiUPdwFF+QlVJni+gNvpQltLMQhob8rew/bWWc/bGTuUr0EUGt0w==
 
 enhanced-resolve@^5.24.4:
-  version "5.27.2"
-  resolved "https://registry.yarnpkg.com/enhanced-resolve/-/enhanced-resolve-5.27.2.tgz#c0fb18511efba2aad9b6459bd2edb6eb9d532b0c"
-  integrity sha512-Cpp3nuaI7ZdgEsvVP6zzk08uxrfGTSUnDwijv6PZfe8qHjcUYv5X9bJF71WTt5HwOeaeVandf9zACK4jcWroNw==
+  version "5.27.3"
+  resolved "https://registry.yarnpkg.com/enhanced-resolve/-/enhanced-resolve-5.27.3.tgz#1ea27cf342dcf89d413d527def7bef09fcaccac6"
+  integrity sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==
   dependencies:
     graceful-fs "^4.2.4"
     tapable "^2.3.3"
