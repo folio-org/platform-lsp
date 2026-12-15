@@ -1,7 +1,7 @@
 {
   "name": "FOLIO LSP",
   "description": "FOLIO LSP (Library Services Platform) is a set of microservices and applications that provide a complete library management system.",
-  "version": "R1-2027-SNAPSHOT.100200000003554",
+  "version": "R1-2027-SNAPSHOT.100200000003583",
   "eureka-components": [
     {
       "name": "folio-kong",
@@ -17,11 +17,11 @@
     },
     {
       "name": "folio-module-sidecar",
-      "version": "4.1.0-SNAPSHOT.2568"
+      "version": "4.1.0-SNAPSHOT.2577"
     },
     {
       "name": "mgr-applications",
-      "version": "4.1.0-SNAPSHOT.2514"
+      "version": "4.1.0-SNAPSHOT.2521"
     },
     {
       "name": "mgr-tenants",
@@ -36,17 +36,17 @@
     "required": [
       {
         "name": "app-platform-minimal",
-        "version": "2.2.0-SNAPSHOT.100200000012113"
+        "version": "2.2.0-SNAPSHOT.100200000012122"
       },
       {
         "name": "app-platform-complete",
-        "version": "3.4.0-SNAPSHOT.100200000011441"
+        "version": "3.4.0-SNAPSHOT.100200000011448"
       }
     ],
     "optional": [
       {
         "name": "app-acquisitions",
-        "version": "2.1.0-SNAPSHOT.100200000012661"
+        "version": "2.1.0-SNAPSHOT.100200000012666"
       },
       {
         "name": "app-agreements",
@@ -54,7 +54,7 @@
       },
       {
         "name": "app-authority-records",
-        "version": "1.1.0-SNAPSHOT.100200000007679"
+        "version": "1.1.0-SNAPSHOT.100200000007687"
       },
       {
         "name": "app-bulk-edit",
@@ -66,7 +66,7 @@
       },
       {
         "name": "app-consortia-manager",
-        "version": "1.5.0-SNAPSHOT.100200000012480"
+        "version": "1.5.0-SNAPSHOT.100200000012524"
       },
       {
         "name": "app-dashboard",
@@ -78,7 +78,7 @@
       },
       {
         "name": "app-data-import",
-        "version": "1.1.0-SNAPSHOT.100200000004251"
+        "version": "1.1.0-SNAPSHOT.100200000004258"
       },
       {
         "name": "app-dcb",
@@ -94,15 +94,15 @@
       },
       {
         "name": "app-eholdings",
-        "version": "1.1.0-SNAPSHOT.100200000012753"
+        "version": "1.1.0-SNAPSHOT.100200000012763"
       },
       {
         "name": "app-erm-usage",
-        "version": "3.1.0-SNAPSHOT.100200000012444"
+        "version": "3.1.0-SNAPSHOT.100200000012446"
       },
       {
         "name": "app-fqm",
-        "version": "2.1.0-SNAPSHOT.100200000012608"
+        "version": "2.1.0-SNAPSHOT.100200000012612"
       },
       {
         "name": "app-gobi",
@@ -114,7 +114,7 @@
       },
       {
         "name": "app-inventory",
-        "version": "1.1.0-SNAPSHOT.100200000005348"
+        "version": "1.1.0-SNAPSHOT.100200000005353"
       },
       {
         "name": "app-licenses",
@@ -122,7 +122,7 @@
       },
       {
         "name": "app-linked-data",
-        "version": "2.1.0-SNAPSHOT.100200000012674"
+        "version": "2.1.0-SNAPSHOT.100200000012682"
       },
       {
         "name": "app-lists",
@@ -130,11 +130,11 @@
       },
       {
         "name": "app-marc-migrations",
-        "version": "3.1.0-SNAPSHOT.100200000011870"
+        "version": "3.1.0-SNAPSHOT.100200000011878"
       },
       {
         "name": "app-marc-storage",
-        "version": "1.1.0-SNAPSHOT.100200000010926"
+        "version": "1.1.0-SNAPSHOT.100200000010935"
       },
       {
         "name": "app-mosaic",
@@ -154,7 +154,7 @@
       },
       {
         "name": "app-quick-marc",
-        "version": "1.1.0-SNAPSHOT.100200000006900"
+        "version": "1.1.0-SNAPSHOT.100200000006908"
       },
       {
         "name": "app-reading-room",
@@ -162,7 +162,7 @@
       },
       {
         "name": "app-reporting",
-        "version": "1.6.0-SNAPSHOT.100200000012182"
+        "version": "1.6.0-SNAPSHOT.100200000012190"
       },
       {
         "name": "app-requests-ecs",
