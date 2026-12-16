@@ -2243,9 +2243,9 @@
     react-final-form "^6.3.0"
 
 "@folio/plugin-find-po-line@>=1.0.0", "@folio/plugin-find-po-line@^7.0.0":
-  version "7.0.1099000000000184"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/plugin-find-po-line/-/plugin-find-po-line-7.0.1099000000000184.tgz#12cae2e59fe4460fbf04569bf07ac69eb9d4fd39"
-  integrity sha512-Wba3kpOzHShHhAfW1/G43ASBFDm+6qeoRMTorOJVQOayWP4lsb5qcWK6dFxSbwOVvrgO98mZSPaW7up26kFN+Q==
+  version "7.0.1099000000000187"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/plugin-find-po-line/-/plugin-find-po-line-7.0.1099000000000187.tgz#740a7a03daa168095dc137aece9fe9087d81666d"
+  integrity sha512-Fwv/NBFWmsgwSDKJtp7LLwo/HyEQoo7elicz2LLOxrik7mQ7525O2nr2BeN/8QH+s5BVYlIWJ9F8nQRwPH7xCw==
   dependencies:
     "@folio/stripes-acq-components" "~7.2.0"
     lodash "^4.17.11"
