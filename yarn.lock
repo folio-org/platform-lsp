@@ -8426,9 +8426,9 @@ safe-buffer@5.2.1, safe-buffer@~5.2.0:
   integrity sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==
 
 sax@^1.5.0:
-  version "1.7.0"
-  resolved "https://registry.yarnpkg.com/sax/-/sax-1.7.0.tgz#90b92b7c4b6c1b2c0b5c81ac68fb0480645f046c"
-  integrity sha512-sq1UrzrIDcC8smnwdVUrcYDLwsP4+WRFa1RicU4/4+qD0k38mU04jRbqGqdIugJNVRR2FPHoxFy4nCD7t3UHvA==
+  version "1.8.0"
+  resolved "https://registry.yarnpkg.com/sax/-/sax-1.8.0.tgz#87d68e2ebd174b6d7679eceb303f06c9100bac1d"
+  integrity sha512-f92gKc12rBI6yXlvk3mBZph6DgEbgLexxFXoRJl5zBiG9KtP3vb3PW3NCVoMkZ7mAlxJbWTjW1hsdCHnE4XU4A==
 
 scheduler@^0.23.2:
   version "0.23.2"
