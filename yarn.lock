@@ -1656,9 +1656,9 @@
     react-query "^3.38.1"
 
 "@folio/eholdings@>=1.1.0":
-  version "11.2.1099000000000959"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/eholdings/-/eholdings-11.2.1099000000000959.tgz#19c3fc379bf9780c86c3f3ddcd9e966d5db7f2db"
-  integrity sha512-XPUjgvF9Dwfa2RbbwclFTIVi7IAehxQyNvwOKCPBbhnfGsijxeT25s+c8e7ig9gNa3L5XZRMQfZBRzZKhaOT3A==
+  version "11.2.1099000000000968"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/eholdings/-/eholdings-11.2.1099000000000968.tgz#d3b31320412472da72ea3b10e5baef8450a2680c"
+  integrity sha512-i1QrEKyJFP2hhUzMo/iFUWgMxDDfXuOu8erwy8ysHoEWd5VYaHet206ds96EJ5p3p/ijWIdTwHeMLt8+OV1rzw==
   dependencies:
     classnames "^2.2.5"
     currency-symbol-map "^4.0.4"
@@ -3007,9 +3007,9 @@
     intl-messageformat "12.2.1"
 
 "@graphql-typed-document-node/core@^3.1.1":
-  version "3.2.0"
-  resolved "https://registry.yarnpkg.com/@graphql-typed-document-node/core/-/core-3.2.0.tgz#5f3d96ec6b2354ad6d8a28bf216a1d97b5426861"
-  integrity sha512-mB9oAsNCm9aM3/SOv4YtBMqZbYj10R7dkq8byBqxGY/ncFwhf2oQzMV+LCRlWoDSEBJ3COiR1yeDvMtsoOsuFQ==
+  version "3.3.0"
+  resolved "https://registry.yarnpkg.com/@graphql-typed-document-node/core/-/core-3.3.0.tgz#7a782fdf15e79b1f94f015718286540d63b8e1dc"
+  integrity sha512-crK4T0JUWj6LdSnXeSRgjXk3oJ36YfeTkJSDDjCv/K7n6gW9Nb+hzfzMaaJLuR3rQNduQQY8LywKILaK0UmWVQ==
 
 "@hello-pangea/dnd@^16.6.0":
   version "16.6.0"
