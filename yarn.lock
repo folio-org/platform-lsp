@@ -2338,9 +2338,9 @@
     uuid "^9.0.0"
 
 "@folio/receiving@>=1.0.0":
-  version "9.0.1099000000000604"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/receiving/-/receiving-9.0.1099000000000604.tgz#e58b024732e1e53cfab25dcd0132a5aec44e9cfd"
-  integrity sha512-mU6bvn6lYxXhXu4a00T9Jj2gQSVBDca3nDTr+UYLwCiew6aukH8UG5x6/BB0berKg7i6vBqUL982CeHElmAz5g==
+  version "9.0.1099000000000607"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/receiving/-/receiving-9.0.1099000000000607.tgz#2b71540301ae7293d54467a144d9542c49c32031"
+  integrity sha512-iXxzyHs9tAZahMZ7yMYf8c3IxcHKK8EDgI+YSK0T+Jq7HgY4IPpzsrI/g4EYWZnDUj03ll7cT0IhuU4DECKxiA==
   dependencies:
     "@folio/stripes-acq-components" "~7.2.0"
     final-form "^4.18.2"
