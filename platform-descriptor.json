@@ -1,7 +1,7 @@
 {
   "name": "FOLIO LSP",
   "description": "FOLIO LSP (Library Services Platform) is a set of microservices and applications that provide a complete library management system.",
-  "version": "R1-2027-SNAPSHOT.100200000003583",
+  "version": "R1-2027-SNAPSHOT.100200000003600",
   "eureka-components": [
     {
       "name": "folio-kong",
@@ -17,7 +17,7 @@
     },
     {
       "name": "folio-module-sidecar",
-      "version": "4.1.0-SNAPSHOT.2577"
+      "version": "4.1.0-SNAPSHOT.2580"
     },
     {
       "name": "mgr-applications",
@@ -29,18 +29,18 @@
     },
     {
       "name": "mgr-tenant-entitlements",
-      "version": "4.1.0-SNAPSHOT.2727"
+      "version": "4.1.0-SNAPSHOT.2802"
     }
   ],
   "applications": {
     "required": [
       {
         "name": "app-platform-minimal",
-        "version": "2.2.0-SNAPSHOT.100200000012122"
+        "version": "2.2.0-SNAPSHOT.100200000012126"
       },
       {
         "name": "app-platform-complete",
-        "version": "3.4.0-SNAPSHOT.100200000011448"
+        "version": "3.4.0-SNAPSHOT.100200000011462"
       }
     ],
     "optional": [
@@ -66,7 +66,7 @@
       },
       {
         "name": "app-consortia-manager",
-        "version": "1.5.0-SNAPSHOT.100200000012524"
+        "version": "1.5.0-SNAPSHOT.100200000012526"
       },
       {
         "name": "app-dashboard",
@@ -94,7 +94,7 @@
       },
       {
         "name": "app-eholdings",
-        "version": "1.1.0-SNAPSHOT.100200000012763"
+        "version": "1.1.0-SNAPSHOT.100200000012764"
       },
       {
         "name": "app-erm-usage",
@@ -102,7 +102,7 @@
       },
       {
         "name": "app-fqm",
-        "version": "2.1.0-SNAPSHOT.100200000012612"
+        "version": "2.1.0-SNAPSHOT.100200000012614"
       },
       {
         "name": "app-gobi",
