@@ -4554,9 +4554,9 @@ camelcase@^6.2.0:
   integrity sha512-Gmy6FhYlCY7uOElZUSbxo2UCDH8owEk996gkbrpsgGtrJLM3J7jGxl9Ic7Qwwj4ivOE5AWZWRMecDdF7hqGjFA==
 
 caniuse-lite@^1.0.30001826, caniuse-lite@^1.0.30001828:
-  version "1.0.30001834"
-  resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001834.tgz#92c3855fce18e01a12ad50f6dd2df5e7017521e9"
-  integrity sha512-m7Jffh8Vc/0K0JdR3aX6Z7iwvq1uzJpGUCTdaiQwBCv2XY7RTB1+m4n102UYldosdAgKCDoilszszKnFxIetPA==
+  version "1.0.30001835"
+  resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001835.tgz#531bb9317d0e57b67c7eb6c8a2b433a63f8f1801"
+  integrity sha512-IG9v1v4TDMba/t3JZ1D1z1N+t2WIkFg3OnHbYwKR0tgbFbDK86BjYKUF1tPV4AzSESzvrSEDCPHvNs6oL5oyww==
 
 canvg@^3.0.11:
   version "3.0.11"
@@ -9308,9 +9308,9 @@ webpack-bundle-analyzer@^5.4.0:
     ws "^8.19.0"
 
 webpack-dev-middleware@^8.8.0:
-  version "8.8.0"
-  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.8.0.tgz#6faadb1ce236fb7d32df1589694999c84d44cbab"
-  integrity sha512-XKRDpdl7s3ACIfsgSBTA43lcJrVgDGQdrfDtbJ2INz9lcm5AU3jiwoskIDedk0kDoSpzv+X35uvKxVNfpxIQMA==
+  version "8.9.0"
+  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.9.0.tgz#b0f32772a11008154c1277099c9bcb007f9b86f7"
+  integrity sha512-8e1J/ByGVAI2S5BzpIDILAvTQUWEDgwVEYfOifyGwvlB/H5DUunAkloe095udlhWPLoim+2DI8QeqItzAFuhtA==
   dependencies:
     memfs "^4.68.2"
     mime-db "^1.54.0"
@@ -9319,9 +9319,9 @@ webpack-dev-middleware@^8.8.0:
     ws "^8.18.3"
 
 webpack-dev-server@^6.3.0:
-  version "6.4.0"
-  resolved "https://registry.yarnpkg.com/webpack-dev-server/-/webpack-dev-server-6.4.0.tgz#72444e8bbb285a08506a9e8f596b33da98f9f552"
-  integrity sha512-UEaFXSrSUEhWuAxYGTKOQmnuKaZzqP1VHGd7ke7gO2XRdu6CVcl1CxWyGom/E70GCwtNuEOtPkMaAjiTx9wRnw==
+  version "6.4.1"
+  resolved "https://registry.yarnpkg.com/webpack-dev-server/-/webpack-dev-server-6.4.1.tgz#787e0ed794e1f29dfa7b499e234292850f7cfd42"
+  integrity sha512-cycVsA9I8ngkyA53HP3kM9oHnOP6XCxkiiNHNI59IMqfrHjM8Y6FC+8n74fXAeC4uErs5+aZetho7Ii+6MBYvQ==
   dependencies:
     "@types/connect-history-api-fallback" "^1.5.4"
     "@types/express" "^5.0.6"
