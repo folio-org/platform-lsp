@@ -2270,10 +2270,24 @@
     lodash "^4.17.4"
     prop-types "^15.6.0"
 
-"@folio/plugin-query-builder@>=1.0.0", "@folio/plugin-query-builder@^3.0.0":
+"@folio/plugin-query-builder@^3.0.0":
   version "3.0.2099000000001753"
   resolved "https://repository.folio.org/repository/npm-folioci/@folio/plugin-query-builder/-/plugin-query-builder-3.0.2099000000001753.tgz#9a7b18b7bc62dce131db77855e38c73b0ce1097f"
   integrity sha512-bYE+QLCShr2pUtzT/HL0j3HXXt091AicAtIaFSAqUqNEr2sur/S3Ksz4IIfLTHhVL2KcT/B8Aiq2/LEFjFtcTQ==
+  dependencies:
+    "@folio/stripes-acq-components" "^7.0.0"
+    classnames "^2.5.1"
+    fuzzysort "^2.0.4"
+    ky "^0.33.2"
+    lodash "^4.17.5"
+    prop-types "^15.5.10"
+    react-query "^3.6.0"
+  optionalDependencies:
+    "@folio/plugin-find-organization" "^6.0.0"
+
+"@folio/plugin-query-builder@https://github.com/folio-org/ui-plugin-query-builder#22c019595639a41572c8af219b80550395a11c94":
+  version "3.0.2"
+  resolved "https://github.com/folio-org/ui-plugin-query-builder#22c019595639a41572c8af219b80550395a11c94"
   dependencies:
     "@folio/stripes-acq-components" "^7.0.0"
     classnames "^2.5.1"
