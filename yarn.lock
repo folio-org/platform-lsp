@@ -2271,9 +2271,9 @@
     prop-types "^15.6.0"
 
 "@folio/plugin-query-builder@>=1.0.0", "@folio/plugin-query-builder@^3.0.0":
-  version "3.0.2099000000001753"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/plugin-query-builder/-/plugin-query-builder-3.0.2099000000001753.tgz#9a7b18b7bc62dce131db77855e38c73b0ce1097f"
-  integrity sha512-bYE+QLCShr2pUtzT/HL0j3HXXt091AicAtIaFSAqUqNEr2sur/S3Ksz4IIfLTHhVL2KcT/B8Aiq2/LEFjFtcTQ==
+  version "3.0.2099000000001763"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/plugin-query-builder/-/plugin-query-builder-3.0.2099000000001763.tgz#175c4c15635245ad18d45d3a0313f81a55de5883"
+  integrity sha512-DQYp6yDv/yQOf6Gr6rt5Ji9G65sfgunDnrbslzg7DdQzlci6v3yp9aKv3oh/mmc4LZ1C53iUZ5+QFVoborChnw==
   dependencies:
     "@folio/stripes-acq-components" "^7.0.0"
     classnames "^2.5.1"
