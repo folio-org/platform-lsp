@@ -2058,9 +2058,9 @@
     "@folio/plugin-find-user" "^8.0.0"
 
 "@folio/organizations@>=1.0.0":
-  version "7.1.1099000000000306"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/organizations/-/organizations-7.1.1099000000000306.tgz#1cc2b3d547c3c54a3c75e84d5164c5aa67a47c90"
-  integrity sha512-VZDvGp1C6QrDzwcvD3HMecULUZbfRwABh+MEeTrr+lPyqYKBVIBKTBRFvZtzYoH3GEyfLwCMr4zxzlUC1ICDmw==
+  version "7.1.1099000000000315"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/organizations/-/organizations-7.1.1099000000000315.tgz#2e8f8f56001867c1937e7a641ecfffb0a83da076"
+  integrity sha512-lg4CAn3zw98BQvoOWjxYxtObtg8ITaoFtnb6l4vtpApiSHRnbIYmaEdOKlm0Wnd/DPYLIfgoGuP4+GOBBwIJAw==
   dependencies:
     "@folio/plugin-find-organization" "^6.0.0"
     "@folio/stripes-acq-components" "~7.2.0"
