@@ -1980,9 +1980,9 @@
     "@folio/stripes-acq-components" "^7.0.0"
 
 "@folio/myprofile@>=1.0.0":
-  version "11.1.1099000000000241"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/myprofile/-/myprofile-11.1.1099000000000241.tgz#3cff1d6a96a5fe87f0821d233abe79c79862cc08"
-  integrity sha512-sTSq1P3Ohx30OSljUzlNFjojlw8+RFlqJTh5OqrDD++jJrUgWWnrtoedo5urObEGm3T6qAOETWwHWXR2k5DClQ==
+  version "11.1.1099000000000250"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/myprofile/-/myprofile-11.1.1099000000000250.tgz#7281c68268d1ea2f2f1780de89d6f8002c8a14f1"
+  integrity sha512-0Nomd2CCUtciUn4ppOTwAqclZsyX0YqY6pKOlk8CCnR9Gn3EaZBIL2s3jeNqK0qtonE0J1LPj9U0N+GwXPfA4g==
   dependencies:
     "@dnd-kit/core" "^6.2.0"
     "@dnd-kit/modifiers" "^9.0.0"
@@ -4374,9 +4374,9 @@ base64-js@^1.3.1:
   integrity sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==
 
 baseline-browser-mapping@^2.11.37:
-  version "2.11.44"
-  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.44.tgz#fe622137f53b0def4f979493662b55ec3dddb564"
-  integrity sha512-PLpJYAY52EQ4M5wQLvf3P4xUN5YkMKgvSj4blxNwUphH7AqgHzXSscLg1xGVHJp0Q7bWAONvTQ8NjUo3R5ERIw==
+  version "2.11.45"
+  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.45.tgz#eb6340ef1cd166acfbca0eb4b9cd58e06be14bc4"
+  integrity sha512-jGxu1T0sEMbUclTZUWjvzFS07g157xXDJsNtift5Tj/j1anqGYRDV9YriaNBWImKyzOMvKS4VLP7azfl4D4gWQ==
 
 batch@0.6.1:
   version "0.6.1"
