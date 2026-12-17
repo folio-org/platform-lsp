@@ -1803,9 +1803,9 @@
     use-deep-compare "^1.1.0"
 
 "@folio/inventory@>=1.4.0":
-  version "14.1.1099000000002244"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/inventory/-/inventory-14.1.1099000000002244.tgz#c68352f33770beb574b06a100ce404187b13840d"
-  integrity sha512-Z/s3sDqKw2bKcLa33mUHl4EeuK+tDDvUiION3nRFLKHxkjltUqhB9iwHOtoe/P7ZlLLlCPRGg1ZE+tEfWdsE/w==
+  version "14.1.1099000000002251"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/inventory/-/inventory-14.1.1099000000002251.tgz#90bbbd5691d32c5e8f68ad4d3149ef3f5718bcdf"
+  integrity sha512-AJ9mmzvaeCW7j0MgMkvfzB3o8cPAn4HPe47+ZsTFUajWsOGtVodZaIpT8NPNFJk9wFsVfyywa8xFFsPw3i1d3w==
   dependencies:
     "@dnd-kit/core" "^6.3.1"
     "@dnd-kit/modifiers" "^9.0.0"
