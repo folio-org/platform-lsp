@@ -1492,9 +1492,9 @@
     "@folio/plugin-find-user" "^8.0.0"
 
 "@folio/circulation-log@>=1.0.0":
-  version "6.2.1099000000000219"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/circulation-log/-/circulation-log-6.2.1099000000000219.tgz#fc4838f614496643f116def2c0f58b8b47ae7cc9"
-  integrity sha512-M6U3qV9r9CK35r2r9D6x9T0pYRLLP3DvrfRx64r+1jz0a+rJ/v+qU2P9J3YExe/Mkts1J+O3sxxXzoajrFPdrw==
+  version "6.2.1099000000000222"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/circulation-log/-/circulation-log-6.2.1099000000000222.tgz#94c8a7f5d995a74b535b302e0d5a8dd448d58953"
+  integrity sha512-40sMx0bu+caxoXfDA95d50L5gvTVdzgholemLBiOdE+TfOAyzqlbtKOfrINevUZHMV+XyvwHW8TZaV9qQXGYXg==
   dependencies:
     "@folio/stripes-acq-components" "~7.1.0"
     lodash "^4.17.5"
