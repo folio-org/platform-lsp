@@ -1803,9 +1803,9 @@
     use-deep-compare "^1.1.0"
 
 "@folio/inventory@>=1.4.0":
-  version "14.1.1099000000002251"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/inventory/-/inventory-14.1.1099000000002251.tgz#90bbbd5691d32c5e8f68ad4d3149ef3f5718bcdf"
-  integrity sha512-AJ9mmzvaeCW7j0MgMkvfzB3o8cPAn4HPe47+ZsTFUajWsOGtVodZaIpT8NPNFJk9wFsVfyywa8xFFsPw3i1d3w==
+  version "14.1.1099000000002255"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/inventory/-/inventory-14.1.1099000000002255.tgz#0d19c8d6c0bc04f36a5a3005b353bb96146ab9bb"
+  integrity sha512-xCQFSWAzKdLkHNJATipe2QtcSKSARnRrC8nwKIIEOkHiJ1+SPLCEnfLQTrHAzNyjVx3p+GPN8fxTtS58rs6zJg==
   dependencies:
     "@dnd-kit/core" "^6.3.1"
     "@dnd-kit/modifiers" "^9.0.0"
@@ -5283,9 +5283,9 @@ ee-first@1.1.1:
   integrity sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==
 
 electron-to-chromium@^1.5.486:
-  version "1.5.511"
-  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.511.tgz#a3f59d71eb8dd1e168a65630951bbee55d3639c2"
-  integrity sha512-QNtMvwPwR+V6o22/rK59BeKI7BQSElZysdRb1jZUEYBMZ1B+5dGm2fVU2u0t0tyteFsu9oVTI41/M37GQpAWcA==
+  version "1.5.512"
+  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.512.tgz#36ae0083c1f5e3072a7083ad1e6c59e0361e2407"
+  integrity sha512-0dl47+f8BGjZse1z12oRD2YjM5aCVNc0XNyH9iTcE17cjQk3q5RMcvM5tdaplBsB7Ttpk2Rk4K0Jm6h8GmkeZw==
 
 emoji-regex@^10.3.0:
   version "10.6.0"
