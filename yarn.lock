@@ -2675,9 +2675,9 @@
     redux-form "^8.3.0"
 
 "@folio/stripes-inventory-components@>=1.0.0":
-  version "2.1.1099000000000047"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-inventory-components/-/stripes-inventory-components-2.1.1099000000000047.tgz#0e8e1e306e701f93a3ed522e4af71c6a281913ca"
-  integrity sha512-CGlA+EvRY/Wf+cPpheZ0aHH0Lh/b4eCiGYCw4FNFI+1Ak30kGg6sUdO/qTtu3+tJOpNrVXRhQ6EVg3PnjuZ4uQ==
+  version "2.1.1099000000000060"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-inventory-components/-/stripes-inventory-components-2.1.1099000000000060.tgz#6d1bd0344c6158e758f3a87378419c44378a5f93"
+  integrity sha512-fR5H+v3GVCsUJXXHn6073K6JACERpR0hvAYVeTnYf1PvFp8VS6Dsi5uvkRld86dMsOqKnoTByQYVXiG1jMC+Yg==
   dependencies:
     "@folio/stripes-acq-components" "^7.0.0"
     history "^4.10.0"
@@ -7113,9 +7113,9 @@ node-object-hash@^1.2.0:
   integrity sha512-UdS4swXs85fCGWWf6t6DMGgpN/vnlKeSGEQ7hJcrs7PBFoxoKLmibc3QRb7fwiYsjdL7PX8iI/TMSlZ90dgHhQ==
 
 node-releases@^2.0.64:
-  version "2.0.69"
-  resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.69.tgz#f20925a596924ad77b783792f53b02314e65b81a"
-  integrity sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==
+  version "2.0.70"
+  resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.70.tgz#d892183cbd118108b63c1abf2e7f285dedade473"
+  integrity sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==
 
 normalize-path@^3.0.0:
   version "3.0.0"
