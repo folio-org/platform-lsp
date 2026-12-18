@@ -2581,9 +2581,9 @@
     uuid "^14.0.2"
 
 "@folio/stripes-core@^11.2.0":
-  version "11.2.1099000000002139"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-core/-/stripes-core-11.2.1099000000002139.tgz#7dde6af31da6b57a3978399ce5813a10a2cafa2e"
-  integrity sha512-9+J3UqgxV+IYhH8njmopq//AaLdnEuy0ddvwRXHqrdY5ToO1mqmBWhKQKvGZ4uCW/qwCh2oZhn/5n9FsmGNBew==
+  version "11.2.1099000000002156"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-core/-/stripes-core-11.2.1099000000002156.tgz#2ad02ad000eaa9689f29dcf63566fb4596eb1e05"
+  integrity sha512-I3pum0S5ar4GXmIkc6a6m7UxEo+xksMFJfUEGMUAn67BK+B8fnBM14oqyZOabsOsH1+obNxM7n2x7e/ZG33sCA==
   dependencies:
     "@apollo/client" "^3.2.1"
     "@module-federation/runtime" "^2.0.0"
