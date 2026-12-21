@@ -1803,15 +1803,15 @@
     use-deep-compare "^1.1.0"
 
 "@folio/inventory@>=1.4.0":
-  version "14.1.1099000000002266"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/inventory/-/inventory-14.1.1099000000002266.tgz#743b5341643aa75fe568ca672cebd210e73d341e"
-  integrity sha512-qaGH0X1GQhl5DoSJJgRhTOI8Cchd4MiTPxjGVLSjibJWbbKDQdJrZfcr5vKbFoBzVpZqIgLi67ryR7jDgHDVsw==
+  version "14.1.1099000000002269"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/inventory/-/inventory-14.1.1099000000002269.tgz#e5eafb2de1a72d9d84c45b90ee7530a8278dae8d"
+  integrity sha512-2Kk4KAOUGWwL8GsEHar81B4dsutkwnLC0L2oOVTswLM2R1HRDWSuw8KKvqu78BGS5jd66T1TvaUxTt/XSfo99g==
   dependencies:
     "@dnd-kit/core" "^6.3.1"
     "@dnd-kit/modifiers" "^9.0.0"
     "@dnd-kit/sortable" "^10.0.0"
     "@dnd-kit/utilities" "^3.2.2"
-    "@folio/stripes-acq-components" "^7.1.0"
+    "@folio/stripes-acq-components" "^7.2.0"
     classnames "^2.3.2"
     file-saver "^2.0.0"
     final-form "^4.18.2"
