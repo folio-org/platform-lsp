@@ -2535,9 +2535,9 @@
     yargs "^18.2.0"
 
 "@folio/stripes-components@^13.0.0":
-  version "13.1.1099000000002040"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-components/-/stripes-components-13.1.1099000000002040.tgz#4000a9f365771a595cb622abfaa50e08f2a7ab4b"
-  integrity sha512-HtsyzIwvwKxiyYE/aIQq83kSz4Fz9cfsAI/0RzuyTM1pNw0bF+QTdymTgyRw1RGj121TvdKZhl4kBy3TgmgZZw==
+  version "13.1.1099000000002076"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-components/-/stripes-components-13.1.1099000000002076.tgz#6c48d6b9139036572516719c4a2d0a3595e4a99b"
+  integrity sha512-T2+UtUbcIkXdkN6QO3zzIZUR5kC2kD0wTVSvc5d+NoVfn9+Cz+9N/g7dkHW2nzQ2tapiFFNgkncNlMbHCe6+eA==
   dependencies:
     "@tiptap/core" "^3.31.3"
     "@tiptap/extension-text-align" "^3.31.3"
@@ -2883,9 +2883,9 @@
     uuid "9.0.0"
 
 "@folio/users@>=2.17.0":
-  version "13.1.1099000000001683"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/users/-/users-13.1.1099000000001683.tgz#3506a23ee3666f9858891f3f10679f6afcf063d7"
-  integrity sha512-rnVirefUGbNyRgih2+jXTJPWQz2ih2+Fu8Kl7npNQ/AP2yvdcp/HmtU7UqfXFxEuOu4266xWUYtexkZgSUaxOA==
+  version "13.1.1099000000001688"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/users/-/users-13.1.1099000000001688.tgz#028f9160e5f89903eeccc9219102cb4e259ab536"
+  integrity sha512-ajA72yShoYlnsD8v7+/VpXh77D3rEELUfQNx4TsLh2vBbIh6xCOha54qj4p5Wtxk03qMU3Vdq2/7skMOk+owsQ==
   dependencies:
     compressorjs "^1.2.1"
     dompurify "^3.2.0"
