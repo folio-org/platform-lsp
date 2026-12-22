@@ -1656,9 +1656,9 @@
     react-query "^3.38.1"
 
 "@folio/eholdings@>=1.1.0":
-  version "11.2.1099000000000984"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/eholdings/-/eholdings-11.2.1099000000000984.tgz#6c84e20cdd72956060a142cbca2668e90122c335"
-  integrity sha512-lHNUuvZNhqvYqVTnTqAlQB9AqA14WTypLUv2JkV/gVyPagKlaY0NlDw7fcv/jiOuNWhXlBByPk2dmVIJ9P0seA==
+  version "11.2.1099000000000996"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/eholdings/-/eholdings-11.2.1099000000000996.tgz#294338f9c7d8015097c185a221e71c9e6200dbde"
+  integrity sha512-594ERLPosQaOvmPBuMxG07T456s/vvVivs8cvCQMHZB1hrnXx85g9T1O61YsMQFiwztYHumutNkLJUuBAbOzzg==
   dependencies:
     classnames "^2.2.5"
     currency-symbol-map "^4.0.4"
@@ -8514,9 +8514,9 @@ send@~0.19.0, send@~0.19.1:
     statuses "~2.0.2"
 
 serialize-javascript@^7.0.3, serialize-javascript@^7.0.5:
-  version "7.1.5"
-  resolved "https://registry.yarnpkg.com/serialize-javascript/-/serialize-javascript-7.1.5.tgz#705b6c784c53c6012390b0698f9f874baafd65d3"
-  integrity sha512-8YxzXvpSvNitephSjF3hUd6xaNJJx8IPXFldxorGn38OqGkRzzSjtzoa2R5BD54jZrZ7kIb3df+oeOzWXEQ+bw==
+  version "7.1.6"
+  resolved "https://registry.yarnpkg.com/serialize-javascript/-/serialize-javascript-7.1.6.tgz#79b13a5eabbad89d26e31f3621c516ac49134568"
+  integrity sha512-ig+UqQwIFgDLXrhdgJBMEvLQ7SwEDlIy7gOdt/7hhqzivcYAbh/VuAtImD0RjEr5UMO2/elTYnurrdMvZOWhRA==
 
 serve-index@^1.9.2:
   version "1.9.2"
