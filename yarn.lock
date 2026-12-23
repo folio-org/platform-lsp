@@ -2535,9 +2535,9 @@
     yargs "^18.2.0"
 
 "@folio/stripes-components@^13.0.0":
-  version "13.1.1099000000002076"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-components/-/stripes-components-13.1.1099000000002076.tgz#6c48d6b9139036572516719c4a2d0a3595e4a99b"
-  integrity sha512-T2+UtUbcIkXdkN6QO3zzIZUR5kC2kD0wTVSvc5d+NoVfn9+Cz+9N/g7dkHW2nzQ2tapiFFNgkncNlMbHCe6+eA==
+  version "13.1.1099000000002105"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-components/-/stripes-components-13.1.1099000000002105.tgz#31507ed10b3d61348177d038b6ba539de025d5b6"
+  integrity sha512-QeaCGkRQFUBcnQ0lIWPRObgDpOmZcAfBJUQsZh4MNsOv6TgceNdnvi+14+O3zvXaseuO1rmoXVErOD8KvZG+xg==
   dependencies:
     "@tiptap/core" "^3.31.3"
     "@tiptap/extension-text-align" "^3.31.3"
