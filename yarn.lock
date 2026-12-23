@@ -2675,9 +2675,9 @@
     redux-form "^8.3.0"
 
 "@folio/stripes-inventory-components@>=1.0.0":
-  version "2.1.1099000000000060"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-inventory-components/-/stripes-inventory-components-2.1.1099000000000060.tgz#6d1bd0344c6158e758f3a87378419c44378a5f93"
-  integrity sha512-fR5H+v3GVCsUJXXHn6073K6JACERpR0hvAYVeTnYf1PvFp8VS6Dsi5uvkRld86dMsOqKnoTByQYVXiG1jMC+Yg==
+  version "2.2.1099000000000069"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-inventory-components/-/stripes-inventory-components-2.2.1099000000000069.tgz#5e7fe90b23dc30842cdcf02c1d50ee1d74ddb1fc"
+  integrity sha512-nfRSeJkB68GoTS8Dvwg4nh7FaCwUxlo0mW5K8pi6mdQcYti5/qc1RGa31SG4cVuARzZiN8TeOxOMU/HndY72iQ==
   dependencies:
     "@folio/stripes-acq-components" "^7.0.0"
     history "^4.10.0"
