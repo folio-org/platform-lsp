@@ -1836,9 +1836,9 @@
     "@folio/plugin-find-instance" "^10.0.0"
 
 "@folio/invoice@>=1.0.0":
-  version "8.1.1099000000000580"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/invoice/-/invoice-8.1.1099000000000580.tgz#5fd27ef3f43de2fc96f445fb3c0d292365e6a268"
-  integrity sha512-O1NU0a7Hm9FvZTL6u6xg5ZJp3dLqW6cVA4pAvLY3g6e3OWFX/L6UVpvtllDQ+4XioZeleSnlwM3ULZv8oZrR3g==
+  version "8.1.1099000000000589"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/invoice/-/invoice-8.1.1099000000000589.tgz#835e29fb19b3de803f554f83652d5981249df617"
+  integrity sha512-7H0mNuXEa0K64WDLCn/UCoInlvL1SKl5Tupj51X6I7qZ7MyNupg31E3xHHrJ6Ls8DTb0ab+eCC7O7b1/MPx4Qw==
   dependencies:
     "@folio/stripes-acq-components" "~7.2.0"
     file-saver "^2.0.0"
