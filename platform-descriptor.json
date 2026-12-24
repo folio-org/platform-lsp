@@ -9,7 +9,7 @@
     },
     {
       "name": "folio-keycloak",
-      "version": "26.9.0-SNAPSHOT.pr134.233d0d8"
+      "version": "26.8.2"
     },
     {
       "name": "folio-module-sidecar",
