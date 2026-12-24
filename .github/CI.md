@@ -29,7 +29,7 @@ Only the Kitfox team and organization admins can run workflows in kitfox-github.
 
 ## release-scan.yml
 
-The workflow sets `permissions: {}` at the top level. The `get-config` job reads `update-config.yml` with `contents: read`. The `update-branches` matrix job, `Update <branch>`, grants `contents: write` and `pull-requests: write` and calls `folio-org/kitfox-github/.github/workflows/platform-release-update.yml@master` for each configured branch. The matrix stays in this workflow, so the run page shows one group per branch. Commits are authored by `eureka-ci[bot]`, pull requests are opened by `github-actions[bot]`. This repository holds no GitHub App key.
+The workflow sets `permissions: {}` at the top level. The `get-config` job reads `update-config.yml` with `contents: read`. The `update-branches` matrix job, `Update <branch>`, grants `contents: write` and `pull-requests: write` and calls `folio-org/kitfox-github/.github/workflows/platform-release-update.yml@master` for each configured branch. The matrix stays in this workflow, so the run page shows one group per branch. Commits are authored by `eureka-ci[bot]`, pull requests are opened by `github-actions[bot]`. This repository holds no Eureka CI App key.
 
 Secrets passed explicitly by the caller:
 
@@ -38,6 +38,7 @@ Secrets passed explicitly by the caller:
 | `DOCKERHUB_USERNAME` | Docker Hub user for Eureka component version lookups |
 | `DOCKERHUB_TOKEN` | Docker Hub token for Eureka component version lookups |
 | `EUREKA_CI_SLACK_BOT_TOKEN` | Slack notifications for branch updates |
+| `EUREKA_CI_REVIEWER_APP_CLIENT_ID`, `EUREKA_CI_REVIEWER_APP_KEY` | Reviewer GitHub App, requests the team reviewers on update pull requests |
 
 Repository variables the chain reads in this repository's context:
 
