@@ -2103,9 +2103,9 @@
     react-final-form-listeners "^1.0.2"
 
 "@folio/plugin-eusage-reports@>=1.0.0":
-  version "4.1.1099000000000249"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/plugin-eusage-reports/-/plugin-eusage-reports-4.1.1099000000000249.tgz#3bb8e81852f0c50fd192deecbfd7df32abf0c4ec"
-  integrity sha512-zYrj8PDi7PvBetweVFVEKaZYSKS51JQC9d2G8WfSSs8GF5TZ6rUoVF1AhfRgsi2XjfOskcUpqSq5aFZ7gQ6J+A==
+  version "4.1.1099000000000250"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/plugin-eusage-reports/-/plugin-eusage-reports-4.1.1099000000000250.tgz#d5e58843497d37c78d1f6978da4a18bb8743818a"
+  integrity sha512-8Msplf6HS9O7ZzlaXsoSc8sH957u1BIYviYGWdbsf+iPzm2AUKRpZrEnCyzXTSAY9cJqRIhHSDYG7vA2GZxLXg==
   dependencies:
     chart.js "^4.4.0"
     lodash "^4.17.21"
@@ -5283,9 +5283,9 @@ ee-first@1.1.1:
   integrity sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==
 
 electron-to-chromium@^1.5.513:
-  version "1.5.514"
-  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.514.tgz#78cbd76cbd3086115a15d9f0ead9e6ba5397b648"
-  integrity sha512-RXFaN3odEsS5dAlmZ2k3HJ506RnVpTNBDobgViNgEQ5oz2OFAgOvB1DNgbdz/uff65MD5ngGKF8s3m3anj9uSw==
+  version "1.5.515"
+  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.515.tgz#a8f02079137e1e184f92d3d38edfe495ce67a48c"
+  integrity sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==
 
 emoji-regex@^10.3.0:
   version "10.6.0"
