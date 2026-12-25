@@ -124,6 +124,11 @@
         "preRelease": "only"
       },
       {
+        "name": "app-erm-usage-reports",
+        "version": "latest",
+        "preRelease": "only"
+      },
+      {
         "name": "app-fqm",
         "version": "latest",
         "preRelease": "only"
