@@ -1606,9 +1606,9 @@
     react-window "^1.8.5"
 
 "@folio/data-import@>=0.0.0":
-  version "11.0.1099000000000432"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/data-import/-/data-import-11.0.1099000000000432.tgz#c0394e3578ef540ab31ee6dd4411d42694223174"
-  integrity sha512-CPYS0k7q6+KO6jAgZ+hvn1/I6CrtukBJejS1Bnco1Q2aj8tBi2vuF5qcosY5BocjrXoKGhX1junutN7KskJQuw==
+  version "11.0.1099000000000439"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/data-import/-/data-import-11.0.1099000000000439.tgz#7d57c156d0b67f3b8a19b93e6becd2e7836edbe7"
+  integrity sha512-Mj0qY/eN9Cj3Gc2RRSRZ/aN//ZVhudGwev2JnKCsaPUx8osm9S4rseYUgmDY8gEPt6MR4pe99Lb+YDofn49UjA==
   dependencies:
     "@folio/stripes-acq-components" "^7.1.0"
     "@folio/stripes-data-transfer-components" "^7.1.0"
