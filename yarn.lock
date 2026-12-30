@@ -1803,9 +1803,9 @@
     use-deep-compare "^1.1.0"
 
 "@folio/inventory@>=1.4.0":
-  version "14.1.1099000000002277"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/inventory/-/inventory-14.1.1099000000002277.tgz#d5c4208c70ab91dacc91f910c9bf862da83d8699"
-  integrity sha512-0f/dun4Fvvm6SbPN4rT2aJDwwYcL+A5NJ3qIeKT6ZR/yiHm9MDppQlBfhZdbsKJaATD/SAaOgzfX3Xm6IDjHjA==
+  version "14.1.1099000000002280"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/inventory/-/inventory-14.1.1099000000002280.tgz#386ecc45812d4039719ddb1690e7d925bbd37bda"
+  integrity sha512-JVSE0oCeT6CyPX4pIZhfRduUKjWDlWKaGrSO5SHCeufonYkTx5YutXnStc9ikWGAtlukVjG6zIxBXXy7HxkyXw==
   dependencies:
     "@dnd-kit/core" "^6.3.1"
     "@dnd-kit/modifiers" "^9.0.0"
@@ -2535,9 +2535,9 @@
     yargs "^18.2.0"
 
 "@folio/stripes-components@^13.0.0":
-  version "13.1.1099000000002105"
-  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-components/-/stripes-components-13.1.1099000000002105.tgz#31507ed10b3d61348177d038b6ba539de025d5b6"
-  integrity sha512-QeaCGkRQFUBcnQ0lIWPRObgDpOmZcAfBJUQsZh4MNsOv6TgceNdnvi+14+O3zvXaseuO1rmoXVErOD8KvZG+xg==
+  version "13.1.1099000000002113"
+  resolved "https://repository.folio.org/repository/npm-folioci/@folio/stripes-components/-/stripes-components-13.1.1099000000002113.tgz#37e235977efd9ed75f659a47b78f917d7c626f9a"
+  integrity sha512-VwbGfB/xerGnocj2b0Uec2yjoVBRZ+JgyyCVuIivyHc1hHBppCnlfMedHIVYiE92kmy7L/tRVG4UhNQYgMalTw==
   dependencies:
     "@tiptap/core" "^3.31.3"
     "@tiptap/extension-text-align" "^3.31.3"
@@ -3256,9 +3256,9 @@
     zustand "^5.0.0"
 
 "@kurkle/color@^0.6.6":
-  version "0.6.6"
-  resolved "https://registry.yarnpkg.com/@kurkle/color/-/color-0.6.6.tgz#34e3a0871371987dc00196e8fe883b0e37681faa"
-  integrity sha512-Bd1NjGyoe27ExXRIBu13YymFP6k/wFxpUkX97Z3RlofLFV43nECB2G8vETZzcZzz2Ct2oRzwYElX65lxyi5UNg==
+  version "0.6.7"
+  resolved "https://registry.yarnpkg.com/@kurkle/color/-/color-0.6.7.tgz#0b37fd786481b2a1ab06b8ee1c80f83f2ffa4e04"
+  integrity sha512-haXpREVo4Yu/30qaeJrB955ArXRQWMtI+mtcGfxOwsq2awXMM5kaYzatnsfbVYKhMOucQ9zzMhNCEQn6jGE7LQ==
 
 "@leichtgewicht/ip-codec@^2.0.1":
   version "2.0.5"
@@ -5293,9 +5293,9 @@ ee-first@1.1.1:
   integrity sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==
 
 electron-to-chromium@^1.5.513:
-  version "1.5.515"
-  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.515.tgz#a8f02079137e1e184f92d3d38edfe495ce67a48c"
-  integrity sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==
+  version "1.5.516"
+  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.516.tgz#276642173fa6471ce26359c0ba4c95d0d3cf1fea"
+  integrity sha512-qcVQGedSRCTGwKH73iaJeqt8zolKv69/exvw/V3bQrXvsMdlHtN39bQyXd9VbiqnItnpdrpB4Bod6+YSJHIRXg==
 
 emoji-regex@^10.3.0:
   version "10.6.0"
@@ -6636,9 +6636,9 @@ json-parse-even-better-errors@^2.3.0:
   integrity sha512-xyFwyhro/JEof6Ghe2iz2NcXoj2sloNsWr/XsERDK/oiPCfaNhl5ONfp+jQdAZRQQ0IJWNzH9zIZF7li91kh2w==
 
 json-schema-traverse@^1.0.0:
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz#ae7bcb3656ab77a73ba5c49bf654f38e6b6860e2"
-  integrity sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug==
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/json-schema-traverse/-/json-schema-traverse-1.1.0.tgz#4d3bc117e252219f077621ac5964f496ccc3ab3e"
+  integrity sha512-//F+WGC8uFp9ueYWUKQhHohF6O7Gud7No1BI/o8OsZ/i/m3AshiQbfgyz3tsTrdpATdM9o8/ngzoK2OmGRGeWw==
 
 json2csv@^4.2.1, json2csv@^4.5.4:
   version "4.5.4"
@@ -9326,9 +9326,9 @@ webpack-bundle-analyzer@^5.4.0:
     ws "^8.19.0"
 
 webpack-dev-middleware@^8.8.0:
-  version "8.9.1"
-  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.9.1.tgz#ec2f9bc620570c272b7f4393e1ef586cb3a892d6"
-  integrity sha512-mhgm35HT7g1KVFMS4pIRPU3Qm83/CwPmGyetCGoJYH1FtpfAV186No2vFo3u+Tg028KNvM85yGal1cKVvIo16w==
+  version "8.10.0"
+  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.10.0.tgz#2ad6cfb43ea099b26752c335e50ab78b97116909"
+  integrity sha512-1/C/Cm4dxnNTlAqCJCgihU+H+KJyui8fUD9B/iyfFN0/A4T8lroq1xkPiTXcgC6S3ouySqXMdkJOkadsMcL4/A==
   dependencies:
     memfs "^4.68.2"
     mime-db "^1.54.0"
