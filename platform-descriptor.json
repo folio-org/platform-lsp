@@ -1,7 +1,7 @@
 {
   "name": "FOLIO LSP",
   "description": "FOLIO LSP (Library Services Platform) is a set of microservices and applications that provide a complete library management system.",
-  "version": "R1-2027-SNAPSHOT.100200000003712",
+  "version": "R1-2027-SNAPSHOT.100200000003724",
   "eureka-components": [
     {
       "name": "folio-kong",
@@ -25,7 +25,7 @@
     },
     {
       "name": "mgr-tenants",
-      "version": "4.1.0-SNAPSHOT.2302"
+      "version": "4.1.0-SNAPSHOT.2305"
     },
     {
       "name": "mgr-tenant-entitlements",
@@ -36,11 +36,11 @@
     "required": [
       {
         "name": "app-platform-minimal",
-        "version": "2.2.0-SNAPSHOT.100200000012157"
+        "version": "2.2.0-SNAPSHOT.100200000012160"
       },
       {
         "name": "app-platform-complete",
-        "version": "3.4.0-SNAPSHOT.100200000011478"
+        "version": "3.4.0-SNAPSHOT.100200000011491"
       }
     ],
     "optional": [
@@ -82,7 +82,7 @@
       },
       {
         "name": "app-dcb",
-        "version": "2.1.0-SNAPSHOT.100200000011986"
+        "version": "2.1.0-SNAPSHOT.100200000012000"
       },
       {
         "name": "app-ebsconet",
@@ -90,7 +90,7 @@
       },
       {
         "name": "app-edge-complete",
-        "version": "2.3.0-SNAPSHOT.100200000011296"
+        "version": "2.3.0-SNAPSHOT.100200000011306"
       },
       {
         "name": "app-eholdings",
@@ -114,11 +114,11 @@
       },
       {
         "name": "app-inn-reach",
-        "version": "2.1.0-SNAPSHOT.100200000012103"
+        "version": "2.1.0-SNAPSHOT.100200000012116"
       },
       {
         "name": "app-inventory",
-        "version": "1.1.0-SNAPSHOT.100200000005371"
+        "version": "1.1.0-SNAPSHOT.100200000005379"
       },
       {
         "name": "app-licenses",
@@ -146,7 +146,7 @@
       },
       {
         "name": "app-notification",
-        "version": "1.1.0-SNAPSHOT.100200000007945"
+        "version": "1.1.0-SNAPSHOT.100200000007953"
       },
       {
         "name": "app-oa",
@@ -170,7 +170,7 @@
       },
       {
         "name": "app-requests-ecs",
-        "version": "2.1.0-SNAPSHOT.100200000011944"
+        "version": "2.1.0-SNAPSHOT.100200000011957"
       },
       {
         "name": "app-requests-mediated",
