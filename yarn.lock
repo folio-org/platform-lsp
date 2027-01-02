@@ -3583,144 +3583,144 @@
   dependencies:
     "@tanstack/query-core" "5.109.0"
 
-"@tiptap/core@3.35.3", "@tiptap/core@^3.31.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/core/-/core-3.35.3.tgz#6cf806d9de9a09320cd4810fb3b0c31f634c080e"
-  integrity sha512-19yPUOZOP9lw3Jyok97qTHFM4mFgan7RoNmT8HXo4aPiH66opOzTSPDMwKhCkUBnDuS5/GEH9kjD8E8AFThXRQ==
+"@tiptap/core@3.35.4", "@tiptap/core@^3.31.3":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/core/-/core-3.35.4.tgz#9fcbfa7aec1ab528d15abe667bbbcd7558f9b569"
+  integrity sha512-KL03cTPtBXYGYeonWWsFbksfHJrCWG6Jee6byw86SENjVL9ug4qjUvSrF3IBH2m+KsXw6OrxYhw2ZYDKQ2yggw==
 
-"@tiptap/extension-blockquote@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-blockquote/-/extension-blockquote-3.35.3.tgz#534384d25db67948daf3499ec0115fd6e81f0c75"
-  integrity sha512-qkdphFSgYENgiBF1o8YQ514b70v7Dj5DC7eZXInnkxORl76iKBc0Oz2/Hqj3JfLsAJR1dqwVRAwo/s5j6P26LA==
+"@tiptap/extension-blockquote@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-blockquote/-/extension-blockquote-3.35.4.tgz#9e3f3c0249875b96a9766ea77ae63ce28763e5b5"
+  integrity sha512-eq25KqW+LQfebcKx93Am9/qKqpQk353jD0MspbI22DXO+v+Bdt2yksiJ749DmswvYYznc4zHyE0e4FHXkER90g==
 
-"@tiptap/extension-bold@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-bold/-/extension-bold-3.35.3.tgz#ae6ecfdd3e7800c3e01990cc9c34e09f8ec13f38"
-  integrity sha512-462Ltz2x7UarED5Zr+mKc4oa4Jk6UrPsPdjvv0RrnhGwvIc76cLULMojZFfuagPXeIGjAGV5boRWmeSVNr1ggA==
+"@tiptap/extension-bold@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-bold/-/extension-bold-3.35.4.tgz#30854198d1ebae406d23af0d0bdb33470b878bdb"
+  integrity sha512-U0JJE3lEm3N57TJ9RmXBIEKwCfbSJ8hUxAOLXpiJQmiiy1JLwS7tymcur+t8h8gwGlwGQj8q7Ya7UQPeVZbKjQ==
 
-"@tiptap/extension-bubble-menu@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-bubble-menu/-/extension-bubble-menu-3.35.3.tgz#2bd83bc601463c93e90b6c9cea1bfe58e6f0ef41"
-  integrity sha512-U7PSIwF7g/S/IjaxffPixFXch5amy0vrusM8E8Mb4hjJeLbT/ONv0R3Q+rj+3Woql7wcD6DE3kAAM/gY1jwM3A==
+"@tiptap/extension-bubble-menu@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-bubble-menu/-/extension-bubble-menu-3.35.4.tgz#1a567a8ff5456ab06755f265c718a80206ef4c9c"
+  integrity sha512-bxc5La5WjAXNTlDXGWjTd+baz3cgNdEZS2nr6aonk9qJ+YZthCNUO9sDf0cxBoimq5z7mzGUlVu81yHFs26/Zg==
   dependencies:
     "@floating-ui/dom" "^1.0.0"
 
-"@tiptap/extension-bullet-list@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-bullet-list/-/extension-bullet-list-3.35.3.tgz#7507b34fd130bbfacc63bb2b7f4f1642b1a7b473"
-  integrity sha512-BAFJVagHT/SOLi/7qWQCpS6urOD3+ZvccKVOZ7YEBD9bmYE8MqtRDCu274J/WefTxHtiM1NzmHICnA/OFyFevg==
+"@tiptap/extension-bullet-list@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-bullet-list/-/extension-bullet-list-3.35.4.tgz#e5888f1bf4737d8f554b4e3bb26cfca1e83ae8a0"
+  integrity sha512-VBE5aNBNAVqUkG22T20xCsW4wHVRuFcEhRL9097tSG9wmXBaM6CC92kQyD60cpSSKYpQJdn+RUQD60rQkE/ahg==
 
-"@tiptap/extension-code-block@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-code-block/-/extension-code-block-3.35.3.tgz#ff9ccf11d83376d80ef5bdef9a4c30195cc49316"
-  integrity sha512-jRv53z5KjR9OvQSLMhBWGmYcSasAU2DIGCH3B0mAl/YR7dfvooo2djrbbsaV5w2X2uQGge61sXMYsVgseBgP8w==
+"@tiptap/extension-code-block@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-code-block/-/extension-code-block-3.35.4.tgz#ec14969b4304144f6c6ddd84ce6cd80910bf3113"
+  integrity sha512-z6E5eGcy8ZHQWr0hhjBDjTDSiuD7GQLTb57pB3ziuzKYEryaKzZlh1LP6PW30cnF5LL6AXYCu1uMgU2E3yvWfw==
 
-"@tiptap/extension-code@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-code/-/extension-code-3.35.3.tgz#ddceb194355022876b382395b48ad46855df11c5"
-  integrity sha512-EHo7wJ0Jlzf/4pmBRtzB22F2cPshuzinZdIwPaezUq+em7JWLDjHewYH2tKg+nyph5QvrBLBrz1OjYt4SVMVjQ==
+"@tiptap/extension-code@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-code/-/extension-code-3.35.4.tgz#1f29a7b812f5f86a9cb298b02ddceab74aae7209"
+  integrity sha512-gpMp8A6rknBD23hCM5S1BeovUfJuF1GADebfYlCXagJoMO5Anf226koNIU7LhviUKVF+PdwuEgW4YdIFDshZMA==
 
-"@tiptap/extension-document@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-document/-/extension-document-3.35.3.tgz#f7b44290d051368c23e2b6a6acf349dcb5c93084"
-  integrity sha512-vfWnaRDLfMWyc4L4FeqN9zsbXIXkUVnlpMzJ4bWuwS/awYveYIO1XIMxwpcRNHSdCyfc5DxNcIN1lS5Cny+Vhw==
+"@tiptap/extension-document@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-document/-/extension-document-3.35.4.tgz#61ed35b000b811c598576c7e124fee1abdaf2fff"
+  integrity sha512-W6AqzIqu2I4+NoX4iWRUIJzDm/JJh9Zp805aqVaLh0m/NMd4mSHs2bz3ViLAe4BVSwBuGZQeBZIQ4Ddeu9c4og==
 
-"@tiptap/extension-dropcursor@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-dropcursor/-/extension-dropcursor-3.35.3.tgz#650a4999803d042d58cf6d349f432d180030d9ad"
-  integrity sha512-H8LJSLc/ytGH50Dv09hYILe6Dbjkw2lqtgA89SPodS8MFcZhfESWF7vS/ymxYU8bYl53o3/jrCLaO+hC9hz+fQ==
+"@tiptap/extension-dropcursor@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-dropcursor/-/extension-dropcursor-3.35.4.tgz#f734d29043e88c72b8f856c5e65432b72a5e4f67"
+  integrity sha512-1CoRI+qTctn97SuFM3oYAfe78dAGE9M6aFMhFNWCzK1gnBMDRoyilcL7nvaxaRQ2hLGDYlvi4lRZgvrh4yXPAg==
 
-"@tiptap/extension-floating-menu@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-floating-menu/-/extension-floating-menu-3.35.3.tgz#50dbe3af55d38cfc2568e5b2f7732faa5b0cf623"
-  integrity sha512-Lu8Y91DPQ8VwuoGmyB3eNOFRQVKEBNoIN+oEjLtCgp/FwYbredTpWxYRFUYTpWP5gdyd2dSPBO9v5slE25Ly0w==
+"@tiptap/extension-floating-menu@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-floating-menu/-/extension-floating-menu-3.35.4.tgz#91d6629c285b3d262badcbdb8dd1c669f77270fe"
+  integrity sha512-0VSnrKkyZ2a35Jk319fQS7V0nfb1JwivN6qQtA+fpkB6DhgOE9E1AWoiyJxNApNBDg4k9Pv/pLDmzB+rnDkjHg==
 
-"@tiptap/extension-gapcursor@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-gapcursor/-/extension-gapcursor-3.35.3.tgz#7e8f163435b713df7b3faa9a72acfa769153c2f8"
-  integrity sha512-IJFgGC8P+VYa9e2gawTJmoK477GGQPkCeSQg7LGiamK4NHsmRlu/T6qKeeFxpm6r3wmReZGAb19mDhn0t58h6Q==
+"@tiptap/extension-gapcursor@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-gapcursor/-/extension-gapcursor-3.35.4.tgz#61cf226cf6f158c7ec3dcb8019b626db74058972"
+  integrity sha512-IZuppUn/Ca36Kt3kRoePU23M7MYN3BtS4+kzMtJw1lx5f5kzFwh/NYr0B6S4rec7i9wqb9qOlvsD1pW/gW0jRA==
 
-"@tiptap/extension-hard-break@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-hard-break/-/extension-hard-break-3.35.3.tgz#d2be313cb20e94b193e7b42ed77537e0fb8be998"
-  integrity sha512-P/v1e305qLrpDjMlT+p3SiapSfC4Kf9cdvytga+du5IE6QNNu1BvpYCjoPzn2+a/nbOIsGMGWLRA9ccTw1FKLQ==
+"@tiptap/extension-hard-break@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-hard-break/-/extension-hard-break-3.35.4.tgz#fca7da94069fe6edbf43b6f563e261978196e250"
+  integrity sha512-uZMXnXyj0IoyQLChz3rYbXmj7EtbHLG0uih0l/mvyaBSE6UGw8aCBIH3DokdsxuJHWt68SltIp77wZgwLWolBw==
 
-"@tiptap/extension-heading@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-heading/-/extension-heading-3.35.3.tgz#be0848081a2b7d068d374f3a8135025f366c67a5"
-  integrity sha512-Uxnnt2k0yDU+n7t7Ir9ph3qqFmEIAskJTwNc4e4iB3RjxRMuv+Jcc304YIZW8LXXT68v78VA9uq94qKK1QpEAw==
+"@tiptap/extension-heading@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-heading/-/extension-heading-3.35.4.tgz#f951a0d5e2bb8d9e7cdd80f87df1a5c3ad6508a3"
+  integrity sha512-+MQeIMSW0NadHgfuh9W0EyN90nCYoF8oQLSlmkRm1gmyYkg4nnztkutlixQdqIB2dIXufjxHzgTQU1PoYKHr3w==
 
-"@tiptap/extension-horizontal-rule@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-horizontal-rule/-/extension-horizontal-rule-3.35.3.tgz#469dce5e0b4fc90abdc518d6427a0b8eaecf0f9d"
-  integrity sha512-UVbduWvA3tqhu/fQqHrfEG8VrC9YxhKXj5tZjHM/hxhL2kCNEajP3l25KW5BL80Tb3JK5wf+83Jtv9zWGo2BjA==
+"@tiptap/extension-horizontal-rule@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-horizontal-rule/-/extension-horizontal-rule-3.35.4.tgz#2a087823a039e222d82557637b2ec0a38e90a684"
+  integrity sha512-A9In71BK0C1Oa4K8bk62Rq5eZRKm5NoX630Z2Oiu9nw08j8R1x1es0Wftb+MY30TwiyTQ+aQtK+7V5m0+4hsfg==
 
-"@tiptap/extension-italic@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-italic/-/extension-italic-3.35.3.tgz#668eb0aff9fad9e6cb4c3a05fbf51552c223d235"
-  integrity sha512-22dQ/mK6wa81lICPfJnd8XRXjZUix+uZDrOo7B6eg3G9enuPbwEhXVvKr97vcN25Fqa1XitV6L4KgpMnEsKkXQ==
+"@tiptap/extension-italic@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-italic/-/extension-italic-3.35.4.tgz#b2628d686a7409c757ac0ab01418969461097dea"
+  integrity sha512-I1wUnxtN/opUCsoPIP2MAz1LDKkm5u4C/f+eqAZxHuGnQ7WQ3h/Eb+FOl0ObWmWDubvzY6gRjfMv8qA7/kyVjA==
 
-"@tiptap/extension-link@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-link/-/extension-link-3.35.3.tgz#2b839648b094bdf5a1a5998cafd74c96bcd4e493"
-  integrity sha512-Yb9l2EqH0Mu475m/bvnUVBWXo/ZQrmi3ZAco0jAOlVflwZ03/XHIQs3i5n43UUufuYSAyiiKdYDYy02tiQ0JoQ==
+"@tiptap/extension-link@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-link/-/extension-link-3.35.4.tgz#74b9d04e1e6c10cfd443406f0146491902819a1a"
+  integrity sha512-JmvPhaL7tA6sCRQfIsM9j9rpykcVlh7KaB7wkSzYF0fSMlE+oOQ2q0ZU2pxoanv7ti3nq0B0HuBtwAdHGX2NPQ==
   dependencies:
     linkifyjs "^4.3.3"
 
-"@tiptap/extension-list-item@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-list-item/-/extension-list-item-3.35.3.tgz#89e80eb26d49db4203eeacaf93693bbfd9b2869f"
-  integrity sha512-2oPpCjmjjEwZBP6TQCQkws7BIEFILoH16E1c8q9ngTTAq34Vo5p1USi/MMM4Kp4tI6K+97GDXgQOEb89x7YO9A==
+"@tiptap/extension-list-item@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-list-item/-/extension-list-item-3.35.4.tgz#ef3dfd7c15255dabef370b7fb711731207daf87d"
+  integrity sha512-ilK/tQYnh+drGG66DNjrnhANAd0K27kX0OF1wyG5DSAHzGIMPUwvlVnSB69HmA725LiBBODZ5AFjPv2lt77P9w==
 
-"@tiptap/extension-list-keymap@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-list-keymap/-/extension-list-keymap-3.35.3.tgz#65e77342856af6397a1329393c5350c113f7f3cf"
-  integrity sha512-9woalZJOHSyD+Zpe9UD7VjxTgmFdyMhsC6TnaHLkNqJnL/Mmp7wt1WkjJE82HXQzElBSQKuzcp3wtVXMUC/9JQ==
+"@tiptap/extension-list-keymap@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-list-keymap/-/extension-list-keymap-3.35.4.tgz#9ba604d1386e5e76dfe3fd9cae3e77850b5ae3cf"
+  integrity sha512-xgFT6lSlAKG/WYePy15c+/gC+r2RP0jk++FMMz70tjiGU/Yp+otXTZhwxtW3h3jSH0Oa2tn1kIpm1DRYkJgaXw==
 
-"@tiptap/extension-list@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-list/-/extension-list-3.35.3.tgz#a0bd765711503624e6b295a35b6d8f95050a50a4"
-  integrity sha512-+RbNb7rUN6lPBQSudFlTlCjr+uY0aWF37mnCRBQ6hKmHW/k5zUZzXmOBOu/nPnSUSpJyMVR6aHBkBC0tU6E6PA==
+"@tiptap/extension-list@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-list/-/extension-list-3.35.4.tgz#c43a83c15439c0cf86a66e045458a36782c130a7"
+  integrity sha512-xcDbWkQaOP1MkdL9k3KBQ5FvJXD2UOX0BW/310Vlrq7FIcKCdbrZLL39BzZMly3jtSjrmdsC6E8NOtp3tWH0KQ==
 
-"@tiptap/extension-ordered-list@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-ordered-list/-/extension-ordered-list-3.35.3.tgz#a58c291ed6248c286f44c2b756518a05bbd63234"
-  integrity sha512-GPU2HCYJgH+HwcMwX2AVMlKwZQi9tmT8HGI0kohAcF3rEDX0mKOSQX0MWGljJDyYV9YFpw/hYD77Zjof62DqDg==
+"@tiptap/extension-ordered-list@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-ordered-list/-/extension-ordered-list-3.35.4.tgz#8675e10aa4d6465547d2f52971351a854623d3d2"
+  integrity sha512-m2ZYkQIp1P5oOy9SpisBoNCw+zGn/pSNlh4KfXdCPLIyD4epZk20UTdzXEv4uVFTw3MKJ76pKkewrCx5ZvCyYQ==
 
-"@tiptap/extension-paragraph@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-paragraph/-/extension-paragraph-3.35.3.tgz#324da982a285efe0f48f8d0f604392bd5e80d2f3"
-  integrity sha512-k1WtcSDCNqnSI2ceuIaXdnQqirQ/My4bajCfynVKL1Jpjr4Tm0Wk/C9+ul7yQeolcr1nYJRAXp3Dyh9q3HX8Ew==
+"@tiptap/extension-paragraph@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-paragraph/-/extension-paragraph-3.35.4.tgz#04455e6a32a4e9134ebcc37c169b0a62c78e1814"
+  integrity sha512-dijy3bIUId26K/pkBAm8zwZLXlkON1W7NPa8ld4ZOeJrYt+IUWu476v+o8ncq336DuJtm1ubLA7mTfrNW8L9wA==
 
-"@tiptap/extension-strike@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-strike/-/extension-strike-3.35.3.tgz#2a6590719a6c13ca03286224971bce02832aab3a"
-  integrity sha512-w+sAF+0DKTTYpigcSysjCeZ6/aw6RLexIybp9NUJg/hKugOU5Xb05ZpeUyFCWl1OkZICsqkTPPnL/kTmNtKhnA==
+"@tiptap/extension-strike@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-strike/-/extension-strike-3.35.4.tgz#a080467fdfa13bf64ccd024bb5d798fe3b28ef18"
+  integrity sha512-d6qjeKv+3Q3S3dnTgsdhJZaH1TUA0ysNPGj6w4ibqSK5cNRvHBUfHU7vMEvA6oGaicrWF8zb7+FAtPMAoWmLzA==
 
 "@tiptap/extension-text-align@^3.31.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-text-align/-/extension-text-align-3.35.3.tgz#6c7a988b5f2b5faceb87e53341a2263ce3e0cde5"
-  integrity sha512-52DIubjvadA9JSutprLkCTA1fzWv8291ANCkJpichsan7e28oe9244ptCVG2bjx0OdqUNF+3NToLlueqUiVkag==
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-text-align/-/extension-text-align-3.35.4.tgz#a3b200177b4a1b2c30b2f6a61a6fe00489990230"
+  integrity sha512-1gG2dZZhsovkdmhtJyzerv8fDJv72fFJT9giwy9Ilr/UIzDMrseccSPSuwI76qXKIRrqpjVsncOlqAvV6mCdeg==
 
-"@tiptap/extension-text@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-text/-/extension-text-3.35.3.tgz#c8f8e2381b458e734ffd0216144d3d7d988145bd"
-  integrity sha512-WpF8yYta1vI1S7EooFEbfh1A+OMmxfnLBogVOg0oMpvdF7joxikUb0RdMQ7A20tiFTERvzdhPx9irPXMSFvr6g==
+"@tiptap/extension-text@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-text/-/extension-text-3.35.4.tgz#a056222004dcbb5530d13ebc5a74a55219752a02"
+  integrity sha512-yZuADxBVeAF0ZI2BFjPFGbhzZUJ2Gu9XMjXbWWzWsErvsfX7Qf3vzC80LHsRD+AzsRs1r7Y+4IvXFFKYt5Q1lA==
 
-"@tiptap/extension-underline@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extension-underline/-/extension-underline-3.35.3.tgz#696526d161ac8ac3fb1e702f78d213dbd5f83a33"
-  integrity sha512-1lP5TZil1Kbf4PmHYFKgKdCt0HguHUxaDtOot7IFJp5SY1iuyVowuamvx2EwAdSU+QYt3AzW6xK8JmaDFYPCMg==
+"@tiptap/extension-underline@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-underline/-/extension-underline-3.35.4.tgz#cb1dc4b69fc65d6b26e991f1ec08075b147fe49c"
+  integrity sha512-zINeTPLa8I09DrOb7PdH84LzcEiDFc1kGZez6zkiki/Z9t02DUeBQebaJ2WV7QF5qMktGSxIZsgVN9mXWmbwDA==
 
-"@tiptap/extensions@3.35.3", "@tiptap/extensions@^3.31.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/extensions/-/extensions-3.35.3.tgz#86b40ad97647f11c8e3d3fb2da833230048ca30b"
-  integrity sha512-BE1WnssGBAmpRmJjsigauAImV29TQu8Fm9ovZrQv9MFLCg894Tefc7kPanhCvHfKm/gAP1ulHh7erynynCYgsw==
+"@tiptap/extensions@3.35.4", "@tiptap/extensions@^3.31.3":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/extensions/-/extensions-3.35.4.tgz#9723693507d4eb323244faa38e82aab521d8bad6"
+  integrity sha512-miSEtJKarQ+O1OqufS81W4BOMq/7Swj0TJNLTZa+i0XdtMG5WVWLqAmljRk93tJGDAJzAPdpX1Tmu/gsw+x+jw==
 
-"@tiptap/pm@3.35.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/pm/-/pm-3.35.3.tgz#c1d895fc399b63038ea0349f6445986399a1aef3"
-  integrity sha512-4zKEl6cjLywBCx0cgoEIswka2DzSFJLdYITWdcuGFJGo+kgIt+FqVaNgN/IUesW9Qbfl669JNEdELKsbzFwaHg==
+"@tiptap/pm@3.35.4":
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/pm/-/pm-3.35.4.tgz#2c42c4220897a09c48e1775d78dcf753fb645581"
+  integrity sha512-hjEipnRBVCB4Jv26rftQmR4WoZkTd2DZvmhoxOn85mMZtW77i3+dELR1d5lbP2nTIVkqXOZx4MlOpcZ7KaAUwQ==
   dependencies:
     prosemirror-changeset "^2.4.4"
     prosemirror-commands "^1.7.2"
@@ -3737,46 +3737,46 @@
     prosemirror-view "^1.42.6"
 
 "@tiptap/react@^3.31.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/react/-/react-3.35.3.tgz#e85accc10364174b9448c9d43047b5382f5fde8a"
-  integrity sha512-PQ8bCpfEddvU9rbJG24N9Pr0ijOV8vsh2Qm2qvOSO9Ppn8DxWrmLzCNI5HqYVv/anjPrOQZ5cCbnwHs7XTsbdA==
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/react/-/react-3.35.4.tgz#7d45cef18baf49e9d79a2283eb3576ff2c56b0e4"
+  integrity sha512-P9RsPM2KiBB933U+aZmOtDUb383ziwd76+/kZUJWRRVDVUgX1B2bIPIvDS+D1/BXWah+wW/I/anNRIlp/OEOFw==
   dependencies:
     "@types/use-sync-external-store" "^0.0.6"
     fast-equals "^5.3.3"
     use-sync-external-store "^1.4.0"
   optionalDependencies:
-    "@tiptap/extension-bubble-menu" "3.35.3"
-    "@tiptap/extension-floating-menu" "3.35.3"
+    "@tiptap/extension-bubble-menu" "3.35.4"
+    "@tiptap/extension-floating-menu" "3.35.4"
 
 "@tiptap/starter-kit@^3.31.3":
-  version "3.35.3"
-  resolved "https://registry.yarnpkg.com/@tiptap/starter-kit/-/starter-kit-3.35.3.tgz#2a8e3d9cde75171951cfca8c25318ea00413b77e"
-  integrity sha512-0cd72+ObEXmJHpnbuEuS76YGz208gIjT95jL/LjlkhV/YH4snWYBIbaM1RVCNjOz7oHGnQ+T4vYnt5iZE3XlWA==
+  version "3.35.4"
+  resolved "https://registry.yarnpkg.com/@tiptap/starter-kit/-/starter-kit-3.35.4.tgz#651763582eb18dc43a227fc305b24ed388d44548"
+  integrity sha512-NdwyTnrGHHb141xh7Ei/1TnbECGzbeoUnWQQ0QKnr0AKtnJ1Hfwmq7/KjAgOBToagkTaB/0s2vsZrhJVk/WRSg==
   dependencies:
-    "@tiptap/core" "3.35.3"
-    "@tiptap/extension-blockquote" "3.35.3"
-    "@tiptap/extension-bold" "3.35.3"
-    "@tiptap/extension-bullet-list" "3.35.3"
-    "@tiptap/extension-code" "3.35.3"
-    "@tiptap/extension-code-block" "3.35.3"
-    "@tiptap/extension-document" "3.35.3"
-    "@tiptap/extension-dropcursor" "3.35.3"
-    "@tiptap/extension-gapcursor" "3.35.3"
-    "@tiptap/extension-hard-break" "3.35.3"
-    "@tiptap/extension-heading" "3.35.3"
-    "@tiptap/extension-horizontal-rule" "3.35.3"
-    "@tiptap/extension-italic" "3.35.3"
-    "@tiptap/extension-link" "3.35.3"
-    "@tiptap/extension-list" "3.35.3"
-    "@tiptap/extension-list-item" "3.35.3"
-    "@tiptap/extension-list-keymap" "3.35.3"
-    "@tiptap/extension-ordered-list" "3.35.3"
-    "@tiptap/extension-paragraph" "3.35.3"
-    "@tiptap/extension-strike" "3.35.3"
-    "@tiptap/extension-text" "3.35.3"
-    "@tiptap/extension-underline" "3.35.3"
-    "@tiptap/extensions" "3.35.3"
-    "@tiptap/pm" "3.35.3"
+    "@tiptap/core" "3.35.4"
+    "@tiptap/extension-blockquote" "3.35.4"
+    "@tiptap/extension-bold" "3.35.4"
+    "@tiptap/extension-bullet-list" "3.35.4"
+    "@tiptap/extension-code" "3.35.4"
+    "@tiptap/extension-code-block" "3.35.4"
+    "@tiptap/extension-document" "3.35.4"
+    "@tiptap/extension-dropcursor" "3.35.4"
+    "@tiptap/extension-gapcursor" "3.35.4"
+    "@tiptap/extension-hard-break" "3.35.4"
+    "@tiptap/extension-heading" "3.35.4"
+    "@tiptap/extension-horizontal-rule" "3.35.4"
+    "@tiptap/extension-italic" "3.35.4"
+    "@tiptap/extension-link" "3.35.4"
+    "@tiptap/extension-list" "3.35.4"
+    "@tiptap/extension-list-item" "3.35.4"
+    "@tiptap/extension-list-keymap" "3.35.4"
+    "@tiptap/extension-ordered-list" "3.35.4"
+    "@tiptap/extension-paragraph" "3.35.4"
+    "@tiptap/extension-strike" "3.35.4"
+    "@tiptap/extension-text" "3.35.4"
+    "@tiptap/extension-underline" "3.35.4"
+    "@tiptap/extensions" "3.35.4"
+    "@tiptap/pm" "3.35.4"
 
 "@types/body-parser@*":
   version "2.2.0"
@@ -4383,10 +4383,10 @@ base64-js@^1.3.1:
   resolved "https://registry.yarnpkg.com/base64-js/-/base64-js-1.5.1.tgz#1b1b440160a5bf7ad40b650f095963481903930a"
   integrity sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==
 
-baseline-browser-mapping@^2.11.45:
-  version "2.11.46"
-  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.46.tgz#71f6ce7c9f367ce5c729c4eac29ed6291593a61f"
-  integrity sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==
+baseline-browser-mapping@^2.11.46:
+  version "2.11.47"
+  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.47.tgz#b1ac07fc038700016705aef98a9d65aeacd6a9e6"
+  integrity sha512-DgQO4E9pKdgLSv5X5TutYIdi6tAgKmOPYHSw3QIIrGcJwuLRk6RiPSjiwhX99KLmXpJ8PCwRh4ROJAMedCgIWQ==
 
 batch@0.6.1:
   version "0.6.1"
@@ -4484,15 +4484,15 @@ broadcast-channel@^3.4.1:
     unload "2.2.0"
 
 browserslist@^4.24.0, browserslist@^4.28.1, browserslist@^4.29.6:
-  version "4.30.0"
-  resolved "https://registry.yarnpkg.com/browserslist/-/browserslist-4.30.0.tgz#4af79140dc2d9771b4adbb4ffb87f65b71dab84d"
-  integrity sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==
+  version "4.30.1"
+  resolved "https://registry.yarnpkg.com/browserslist/-/browserslist-4.30.1.tgz#1a603a94b464068408462bb0b65a455485be7584"
+  integrity sha512-HgwQ8fqZzW2wTpHVOL9I2NB+cCNtwqidQvnFWLsGCCJv/un56bk1Wzh2fHJRsqtPxp7r88VqAW4Ktx7cXbvSKg==
   dependencies:
-    baseline-browser-mapping "^2.11.45"
+    baseline-browser-mapping "^2.11.46"
     caniuse-lite "^1.0.30001835"
-    electron-to-chromium "^1.5.513"
-    node-releases "^2.0.70"
-    update-browserslist-db "^1.4.0"
+    electron-to-chromium "^1.5.517"
+    node-releases "^2.0.72"
+    update-browserslist-db "^1.4.1"
 
 buffer-from@^1.0.0:
   version "1.1.2"
@@ -4604,9 +4604,9 @@ chart.js@^2.9.3:
     moment "^2.10.2"
 
 chart.js@^4.4.0:
-  version "4.6.4"
-  resolved "https://registry.yarnpkg.com/chart.js/-/chart.js-4.6.4.tgz#93ff37901c9bb94580dfbbc9d1b029146dd83099"
-  integrity sha512-gY/VvLgTTN1lLn3CPDjkaNp3SGj8rYbE0mQy3DAGJO4Gi8wyRz3045j8srUntjZpJCwErHBJ/bww1X9OGnZdAQ==
+  version "4.6.5"
+  resolved "https://registry.yarnpkg.com/chart.js/-/chart.js-4.6.5.tgz#caf895d5765ecb076868a359ae37146b365992eb"
+  integrity sha512-VGHuiFGRQhUGgMZ/VZGPinNXE+cKX3UsuAVUDdOtRkn1JiRcVDOAyjnaHN2bJ0//O953IdCARYE7uvKV0I8Fow==
   dependencies:
     "@kurkle/color" "^0.6.6"
 
@@ -5228,9 +5228,9 @@ domhandler@^5.0, domhandler@^5.0.2, domhandler@^5.0.3:
     domelementtype "^2.3.0"
 
 dompurify@^3.0.9, dompurify@^3.1.3, dompurify@^3.1.7, dompurify@^3.2.0, dompurify@^3.3.1, dompurify@^3.3.3:
-  version "3.5.2"
-  resolved "https://registry.yarnpkg.com/dompurify/-/dompurify-3.5.2.tgz#073edeb7f76f6d6ad5a3a0c55acfb11efe5cf27e"
-  integrity sha512-RvrJuC66vrhoj+qX7KJCM8b4831WYkav0NakRZhnAT283CIBYTfl87wAkqO6r9OPKJDoaNcMexNQRIDW94azOg==
+  version "3.5.3"
+  resolved "https://registry.yarnpkg.com/dompurify/-/dompurify-3.5.3.tgz#3ffc75bbc9da578269035abda5f5d3bfe9ae31a1"
+  integrity sha512-9BxfUHwd3IaEyVPtuPJtby9zT4rMmVY3KRJ3AloWZvEa2l1poVqHB+fknyv8ySOWDfNFXays4eEzqNP2/uesxQ==
   optionalDependencies:
     "@types/trusted-types" "^2.0.7"
 
@@ -5292,10 +5292,10 @@ ee-first@1.1.1:
   resolved "https://registry.yarnpkg.com/ee-first/-/ee-first-1.1.1.tgz#590c61156b0ae2f4f0255732a158b266bc56b21d"
   integrity sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==
 
-electron-to-chromium@^1.5.513:
-  version "1.5.517"
-  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.517.tgz#07baf337dccb7122cd03bd8a2b880550b5b6038c"
-  integrity sha512-xLabu7/GolFWpERFLb/RNIVTAsOEmMfWHcCwFnv0I5yqs9O5FMpMxrmSiceqan+qmqLP9JxM9BLVB0TCzVGAqw==
+electron-to-chromium@^1.5.517:
+  version "1.5.518"
+  resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.518.tgz#2140709aa9b29530a2b20ff61cfb14d77054e59f"
+  integrity sha512-cxFDu0L6zmUM+dcVmAk9AbxsRN6rMIoL93bldEG6dgoSWl1SCV/VfZP0eNT49pR0me3F5VsCMak6Ilwd33FlOg==
 
 emoji-regex@^10.3.0:
   version "10.6.0"
@@ -5313,9 +5313,9 @@ encodeurl@^2.0.0, encodeurl@~2.0.0:
   integrity sha512-mIteYONiEfc4xWf2F1WXovh1c8npzS00vNeiUPdwFF+QlVJni+gNvpQltLMQhob8rew/bWWc/bGTuUr0EUGt0w==
 
 enhanced-resolve@^5.24.4:
-  version "5.27.3"
-  resolved "https://registry.yarnpkg.com/enhanced-resolve/-/enhanced-resolve-5.27.3.tgz#1ea27cf342dcf89d413d527def7bef09fcaccac6"
-  integrity sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==
+  version "5.28.0"
+  resolved "https://registry.yarnpkg.com/enhanced-resolve/-/enhanced-resolve-5.28.0.tgz#4be3fb9e01b99e0d9f55def650bc440ae83dedd9"
+  integrity sha512-EgtAtmN3lRLQKxte2iXkH9Bfs/cvmd/t/gaCwwKEGVpJA9dBjeat0EjwmLmnVaVEamuCu69AZjah5ICmOxB6Ag==
   dependencies:
     graceful-fs "^4.2.4"
     tapable "^2.3.3"
@@ -6157,9 +6157,9 @@ hoist-non-react-statics@^3.1.0, hoist-non-react-statics@^3.3.0, hoist-non-react-
     react-is "^16.7.0"
 
 html-entities@^2.1.0:
-  version "2.6.3"
-  resolved "https://registry.yarnpkg.com/html-entities/-/html-entities-2.6.3.tgz#a4ab90b3912666be159d827adeb4d423bd424841"
-  integrity sha512-48AzGsAcrhfx/6AUGaUYo80i3LGMIJdKobWL1A2LUv7jA+aFy/bL+9cMppN0ovSWDuqqZkKp43p1elFE68EH9g==
+  version "2.6.4"
+  resolved "https://registry.yarnpkg.com/html-entities/-/html-entities-2.6.4.tgz#f481fff63ab3ef303651021c931177dd848a138f"
+  integrity sha512-0fjvoQ2BZePxkqBplTZgNJeyqVKc0SLpuYxYE/REUoNmAyX954YJQVNeL+l7rTx3MnUcJDqXKBQSD61fnpBxwA==
 
 html-escaper@^3.0.3:
   version "3.0.3"
@@ -6250,9 +6250,9 @@ http-errors@~1.8.0:
     toidentifier "1.0.1"
 
 http-proxy-middleware@^4.2.2:
-  version "4.2.2"
-  resolved "https://registry.yarnpkg.com/http-proxy-middleware/-/http-proxy-middleware-4.2.2.tgz#5218c29cef50ee4b5e8db63e481a285d50ecd6d7"
-  integrity sha512-GHP6tbjWsdSZbWSyqYvwPwoR76ozJ2IccVYoBR702N9vfqO0KBIwJ9vkDRErxwbb5Z6ej2Wn+9D/YitlUTseSQ==
+  version "4.2.3"
+  resolved "https://registry.yarnpkg.com/http-proxy-middleware/-/http-proxy-middleware-4.2.3.tgz#787a6b463e116f89f59fde10df848b1d8b354422"
+  integrity sha512-lzbU9rK7myfCRo27xyjn217C4v+3kLHB/zHw7ZU0SPar6XN5WUZURqLPJi+1eR9dxOHqa1VLGglQuS8UbjX9Jw==
   dependencies:
     debug "^4.4.3"
     httpxy "^0.5.6"
@@ -6609,9 +6609,9 @@ js-sha3@0.8.0:
   integrity sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==
 
 js-yaml@^4.1.0:
-  version "4.3.3"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-4.3.3.tgz#05026444ba28c5fcb391f1cc6a318784b9f26687"
-  integrity sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==
+  version "4.4.1"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-4.4.1.tgz#7bd3bb0b0f185ed3a1dcbd9d58990027c918a2f8"
+  integrity sha512-svwIS0SE9q6RonYg6FL30Xo+7Lia6Rr4/YcsYiOjxmxjiMQIiaAtB/qD8/8hgmyEJ+UM1eckVlHRbN9Ambu6VQ==
   dependencies:
     argparse "^2.0.1"
 
@@ -7033,9 +7033,9 @@ minimist@^1.2.0, minimist@^1.2.3, minimist@^1.2.8:
   integrity sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==
 
 minimizer-webpack-plugin@^5.6.1:
-  version "5.16.3"
-  resolved "https://registry.yarnpkg.com/minimizer-webpack-plugin/-/minimizer-webpack-plugin-5.16.3.tgz#854a1a5092e4c9ff70b817364ef153c7962335b2"
-  integrity sha512-zNLr2mFgEdxh82a73iYXiTWcEPAJwUwDxcwVIjOchnVeqmD+MGaLTrdNfVAZp3+I5j0GGFMV0kGcZ5T5W3kk8A==
+  version "5.17.0"
+  resolved "https://registry.yarnpkg.com/minimizer-webpack-plugin/-/minimizer-webpack-plugin-5.17.0.tgz#d1a334973e6a26c6f66e8123107cb09d95666c04"
+  integrity sha512-OulhruGZ9Ea4OE6kkVO1XGLCQ+F3H54f48IzSdVSjedZ30WEWDBmsggZ12rwjQ9Lhoc9GHO8q7lPst3mzmwC5w==
   dependencies:
     jest-worker "^27.4.5"
     schema-utils "^4.8.5"
@@ -7130,10 +7130,10 @@ node-object-hash@^1.2.0:
   resolved "https://registry.yarnpkg.com/node-object-hash/-/node-object-hash-1.4.2.tgz#385833d85b229902b75826224f6077be969a9e94"
   integrity sha512-UdS4swXs85fCGWWf6t6DMGgpN/vnlKeSGEQ7hJcrs7PBFoxoKLmibc3QRb7fwiYsjdL7PX8iI/TMSlZ90dgHhQ==
 
-node-releases@^2.0.70:
-  version "2.0.71"
-  resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.71.tgz#d469bb3dff8318bf94a620c571edc5535b6db135"
-  integrity sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==
+node-releases@^2.0.72:
+  version "2.0.72"
+  resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.72.tgz#9b9a6974ae43e2fe27ca39945cd892ea47e729a3"
+  integrity sha512-DfKVDIpTT6idibqkOHHrgDpjY30KNm2NDr1i4pTFwDxkhS4C+9ydkx0IAV9WVMYc5kBtCsNTgTc2BXPcdRELDw==
 
 normalize-path@^3.0.0:
   version "3.0.0"
@@ -7872,9 +7872,9 @@ react-dropzone@^15.0.0:
     prop-types "^15.8.1"
 
 react-dropzone@^20.2.1:
-  version "20.2.3"
-  resolved "https://registry.yarnpkg.com/react-dropzone/-/react-dropzone-20.2.3.tgz#c53754a2342d19feebadf27067efe629c0cf3102"
-  integrity sha512-FjjKccxEb43zRIgfjeYS7EAhz2FzRXZmql4ypBTSqb3uxW30QaCYCCtjAyYNbRBxCHBtf7lGeoBaunKC7pV+0g==
+  version "20.2.9"
+  resolved "https://registry.yarnpkg.com/react-dropzone/-/react-dropzone-20.2.9.tgz#adaa2e62ac7b289cbc55dc5d903fa4ab46d793a7"
+  integrity sha512-XW0gP9UjsyDqcAHKl9TVDexOWr8HHyvpf5jzXR+XMhEgJlAD2DviI7hzIYU4g/p1TiIv66yNFHzKSm7v2c36PQ==
   dependencies:
     attr-accept "^4.0.1"
     file-selector "^5.0.3"
@@ -9168,7 +9168,7 @@ unpipe@~1.0.0:
   resolved "https://registry.yarnpkg.com/unpipe/-/unpipe-1.0.0.tgz#b2bf4ee8514aae6165b4817829d21b2ef49904ec"
   integrity sha512-pjy2bYhSsufwWlKwPc+l3cN7+wuJlK6uz0YdJEOlQDbl6jo/YlPi4mb8agUkVC8BF7V8NuzeyPNqRksA3hztKQ==
 
-update-browserslist-db@^1.4.0:
+update-browserslist-db@^1.4.1:
   version "1.4.1"
   resolved "https://registry.yarnpkg.com/update-browserslist-db/-/update-browserslist-db-1.4.1.tgz#fb0e77f353490b26c1b7ed7166bf3a8caffc27eb"
   integrity sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==
@@ -9303,9 +9303,9 @@ warning@^4.0.0:
     loose-envify "^1.0.0"
 
 watchpack@^2.5.2, watchpack@^2.8.0:
-  version "2.8.1"
-  resolved "https://registry.yarnpkg.com/watchpack/-/watchpack-2.8.1.tgz#4df4b519da93a1ba4f6c1d4ad1b7bcdcf85a4cf7"
-  integrity sha512-mZ6sbis7A4vftGDR/uoFvAveEMnang//rKk2WB0B34GtXt+p6yMS7lx23s7BozLpFRPlvHoLhjgI6CXns7w5Pg==
+  version "2.9.2"
+  resolved "https://registry.yarnpkg.com/watchpack/-/watchpack-2.9.2.tgz#a623b28b097f673973abfa2ded0cb02296af13fb"
+  integrity sha512-2LsGBaopNTSqfvBaIOif5IIcccNPAKzI6foWNZmmsuVgtE5E2bgvQsAGo2TUPkjCNrYGYAue+Zer3779lyqc4Q==
   dependencies:
     graceful-fs "^4.1.2"
 
@@ -9325,10 +9325,10 @@ webpack-bundle-analyzer@^5.4.0:
     sirv "^3.0.2"
     ws "^8.19.0"
 
-webpack-dev-middleware@^8.8.0:
-  version "8.10.0"
-  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.10.0.tgz#2ad6cfb43ea099b26752c335e50ab78b97116909"
-  integrity sha512-1/C/Cm4dxnNTlAqCJCgihU+H+KJyui8fUD9B/iyfFN0/A4T8lroq1xkPiTXcgC6S3ouySqXMdkJOkadsMcL4/A==
+webpack-dev-middleware@^8.10.0, webpack-dev-middleware@^8.8.0:
+  version "8.10.1"
+  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-8.10.1.tgz#03db5fa5e4358bae5ff7b80d2499cbefec40b912"
+  integrity sha512-c78sA2P+UWlh5DF57xphQGsEkymcawfmBzXscjCmlTSfDZYpqdkqKmbPBD0fwbzb/RHaHBjaFh7qppwkxsi/XA==
   dependencies:
     memfs "^4.68.2"
     mime-db "^1.54.0"
@@ -9337,9 +9337,9 @@ webpack-dev-middleware@^8.8.0:
     ws "^8.18.3"
 
 webpack-dev-server@^6.3.0:
-  version "6.4.1"
-  resolved "https://registry.yarnpkg.com/webpack-dev-server/-/webpack-dev-server-6.4.1.tgz#787e0ed794e1f29dfa7b499e234292850f7cfd42"
-  integrity sha512-cycVsA9I8ngkyA53HP3kM9oHnOP6XCxkiiNHNI59IMqfrHjM8Y6FC+8n74fXAeC4uErs5+aZetho7Ii+6MBYvQ==
+  version "6.5.0"
+  resolved "https://registry.yarnpkg.com/webpack-dev-server/-/webpack-dev-server-6.5.0.tgz#640b5f0e28fb2da0364868a4ffc79f3b12c2d2d5"
+  integrity sha512-+2saogHLuknGfh/amXhMDKJi0gaefYQInpzX0QxDa3+4MwjstI6dHsUSdHY2tEwkp17q8Hq900fNyQV6k5zthQ==
   dependencies:
     "@types/connect-history-api-fallback" "^1.5.4"
     "@types/express" "^5.0.6"
@@ -9359,7 +9359,7 @@ webpack-dev-server@^6.3.0:
     schema-utils "^4.8.6"
     serve-index "^1.9.2"
     watchpack "^2.8.0"
-    webpack-dev-middleware "^8.8.0"
+    webpack-dev-middleware "^8.10.0"
     ws "^8.23.1"
 
 webpack-hot-middleware@^2.25.1:
